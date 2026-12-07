@@ -7,8 +7,10 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "datos"); os.makedirs(DATOS, exist_ok=True)
 UA = {"User-Agent": "druta-radares/1.0 (+https://github.com/mirlogames26-create/druta-radares)"}
 DGT = "https://nap.dgt.es/datex2/dgt/PredefinedLocationsPublication/radares/content.xml"
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
-            "https://overpass.kumi.systems/api/interpreter"]
+# 7-12-2026: la Action fallo (los tres servidores de Overpass respondian con error); se anade el de maps.mail.ru,
+# que si contesta, y se reintenta tres veces con dos minutos de espera
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+            "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
 AREAS = 'area["ISO3166-1"="ES"][admin_level=2]->.es;area["ISO3166-1"="PT"][admin_level=2]->.pt;'
 Q_VEL = ('[out:json][timeout:600];' + AREAS +
          '(node["highway"="speed_camera"](area.es);node["highway"="speed_camera"](area.pt);'
@@ -24,7 +26,7 @@ def get(url, data=None, timeout=660):
     return urllib.request.urlopen(req, timeout=timeout).read()
 
 def overpass(q, nombre):
-    for intento in range(2):
+    for intento in range(3):
         for ep in OVERPASS:
             try:
                 d = get(ep, urllib.parse.urlencode({"data": q}).encode())
@@ -34,7 +36,7 @@ def overpass(q, nombre):
                 print("OK", nombre, n, "elementos de", ep); return
             except Exception as ex:
                 print("  fallo", ep, ex)
-        time.sleep(60)
+        time.sleep(120)
     sys.exit("No se pudo bajar " + nombre)
 
 x = get(DGT, timeout=180)
