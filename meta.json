@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-05",
- "radares": 3664,
+ "fecha": "2026-12-07",
+ "radares": 3674,
  "por_tipo": {
-  "tramo_fin": 223,
-  "fijo": 2987,
-  "tramo_inicio": 228,
+  "tramo_fin": 225,
+  "fijo": 2993,
+  "tramo_inicio": 230,
   "semaforo": 226
  },
  "fuentes": [
