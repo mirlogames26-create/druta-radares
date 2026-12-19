@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """Baja las fuentes de los radares a datos/: el inventario de la DGT (NAP, DATEX II) y los radares de OpenStreetMap
-de Espana y Portugal (Overpass: velocidad y tramo; camaras de semaforo). Si alguna falla, sale con error y no se
-toca radares.json (se queda el de la semana anterior)."""
+de Espana y Portugal (Overpass: velocidad y tramo; camaras de semaforo). Si falla la DGT o los de velocidad, sale con
+error y no se toca radares.json (se queda el de la semana anterior); si fallan solo los semaforos, sigue y
+unir_radares.py usa los semaforos de la lista anterior (14-12-2026)."""
 import os, sys, json, time, urllib.request, urllib.parse
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "datos"); os.makedirs(DATOS, exist_ok=True)
@@ -25,7 +26,7 @@ def get(url, data=None, timeout=660):
     req = urllib.request.Request(url, data=data, headers=UA)
     return urllib.request.urlopen(req, timeout=timeout).read()
 
-def overpass(q, nombre):
+def overpass(q, nombre, obligatorio=True):
     for intento in range(3):
         for ep in OVERPASS:
             try:
@@ -37,10 +38,15 @@ def overpass(q, nombre):
             except Exception as ex:
                 print("  fallo", ep, ex)
         time.sleep(120)
-    sys.exit("No se pudo bajar " + nombre)
+    if obligatorio: sys.exit("No se pudo bajar " + nombre)
+    # 14-12-2026: la Action fallo otra vez porque los servidores no daban los semaforos (consulta pesada) aunque si los
+    # radares de velocidad. Los semaforos ya no paran la actualizacion: unir_radares.py usa los de la semana anterior.
+    f = os.path.join(DATOS, nombre)
+    if os.path.exists(f): os.remove(f)
+    print("AVISO: no se pudo bajar", nombre, "- se usan los de la lista anterior")
 
 x = get(DGT, timeout=180)
 if b"CabinasCinemometro" not in x: sys.exit("La DGT no ha devuelto el inventario de radares")
 open(os.path.join(DATOS, "radares_dgt.xml"), "wb").write(x); print("OK DGT", len(x), "bytes")
 overpass(Q_VEL, "osm_todos.json")
-overpass(Q_SEM, "osm_semaforos.json")
+overpass(Q_SEM, "osm_semaforos.json", obligatorio=False)
