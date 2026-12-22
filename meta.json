@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-05",
- "radares": 3664,
+ "fecha": "2026-12-19",
+ "radares": 3702,
  "por_tipo": {
-  "tramo_fin": 223,
-  "fijo": 2987,
-  "tramo_inicio": 228,
-  "semaforo": 226
+  "tramo_fin": 235,
+  "fijo": 2998,
+  "tramo_inicio": 240,
+  "semaforo": 229
  },
  "fuentes": [
   "DGT, inventario de radares (NAP, CC BY 4.0)",

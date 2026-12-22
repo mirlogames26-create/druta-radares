@@ -120,7 +120,15 @@ for el in osm:
         for p in dev:
             rb = rumbo(ini[0], p) if ini and hav(ini[0], p) > 5 else None
             anadir(p[0], p[1], "fijo", lim, rb, "OSM velocidad")
-sem = json.load(open(os.path.join(DATOS, "osm_semaforos.json"), encoding="utf-8"))["elements"]
+F_SEM = os.path.join(DATOS, "osm_semaforos.json")
+# si no se pudieron bajar los semaforos (bajar.py, 14-12-2026), se usan los de la lista anterior
+SEM_ANTERIORES = None
+if os.path.exists(F_SEM):
+    sem = json.load(open(F_SEM, encoding="utf-8"))["elements"]
+else:
+    sem = []
+    SEM_ANTERIORES = [r for r in json.load(open(os.path.join(RAIZ, "radares.json"), encoding="utf-8")) if r[2] == "semaforo"]
+    print("Semaforos de la lista anterior:", len(SEM_ANTERIORES))
 # Camaras de semaforo en rojo etiquetadas en OSM como radar de velocidad (highway=speed_camera con nota «SEM ...»,
 # «semáforo en rojo», speed_camera/enforcement=traffic_signals, o que son la camara de una relacion de semaforo):
 # no son de velocidad. Si ya estan en una relacion de semaforo (con su sentido) se quitan; si no, van como semaforo.
@@ -152,6 +160,8 @@ for el in sem:
         anadir(el["lat"], el["lon"], "semaforo", 0, None, "OSM semaforo")
 for el in SEM_SUELTOS:
     anadir(el["lat"], el["lon"], "semaforo", 0, None, "OSM semaforo (etiquetado como velocidad)")
+for r in SEM_ANTERIORES or []:
+    anadir(r[0], r[1], "semaforo", 0, None if r[4] == -1 else r[4], "semaforos de la lista anterior")
 
 # --- 4. correcciones de los usuarios (comprobadas) ---
 COL = {"tipo": 2, "limite": 3, "rumbo": 4, "paralela": 5}
