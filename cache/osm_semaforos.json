@@ -1,0 +1,7945 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-22T22:19:41Z",
+    "timestamp_areas_base": "2026-12-22T19:47:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 13503783478,
+  "lat": 41.3518382,
+  "lon": 2.1055658,
+  "tags": {
+    "direction": "45",
+    "enforcement": "traffic_signals",
+    "highway": "speed_camera"
+  }
+},
+{
+  "type": "node",
+  "id": 13503824604,
+  "lat": 41.3500681,
+  "lon": 2.1030558,
+  "tags": {
+    "direction": "230",
+    "enforcement": "traffic_signals",
+    "highway": "speed_camera"
+  }
+},
+{
+  "type": "node",
+  "id": 13503825070,
+  "lat": 41.3521804,
+  "lon": 2.1095094,
+  "tags": {
+    "direction": "125",
+    "enforcement": "traffic_signals",
+    "highway": "speed_camera"
+  }
+},
+{
+  "type": "node",
+  "id": 13503836487,
+  "lat": 41.3526144,
+  "lon": 2.1089401,
+  "tags": {
+    "direction": "295",
+    "enforcement": "traffic_signals",
+    "highway": "speed_camera"
+  }
+},
+{
+  "type": "node",
+  "id": 13503841121,
+  "lat": 41.3487690,
+  "lon": 2.1124455,
+  "tags": {
+    "direction": "320",
+    "enforcement": "traffic_signals",
+    "highway": "speed_camera"
+  }
+},
+{
+  "type": "node",
+  "id": 13503847150,
+  "lat": 41.3471971,
+  "lon": 2.1072110,
+  "tags": {
+    "direction": "345",
+    "enforcement": "traffic_signals",
+    "highway": "speed_camera"
+  }
+},
+{
+  "type": "node",
+  "id": 14169267684,
+  "lat": 38.1710502,
+  "lon": -0.8410583,
+  "tags": {
+    "camera:type": "fixed",
+    "enforcement": "traffic_signals",
+    "fixme": "Exact placement and add enforcement relation",
+    "man_made": "surveillance",
+    "surveillance": "traffic",
+    "surveillance:type": "camera",
+    "surveillance:zone": "traffic"
+  }
+},
+{
+  "type": "node",
+  "id": 14433076405,
+  "lat": 43.2627644,
+  "lon": -2.9502115,
+  "tags": {
+    "camera:direction": "305",
+    "camera:type": "fixed",
+    "enforcement": "traffic_signals",
+    "man_made": "surveillance",
+    "surveillance": "traffic",
+    "surveillance:type": "camera"
+  }
+},
+{
+  "type": "node",
+  "id": 14433076406,
+  "lat": 43.2627834,
+  "lon": -2.9505376,
+  "tags": {
+    "camera:direction": "125",
+    "camera:type": "fixed",
+    "enforcement": "traffic_signals",
+    "man_made": "surveillance",
+    "surveillance": "traffic",
+    "surveillance:type": "camera"
+  }
+},
+{
+  "type": "node",
+  "id": 14433076407,
+  "lat": 43.2624847,
+  "lon": -2.9499181,
+  "tags": {
+    "camera:direction": "125",
+    "camera:type": "fixed",
+    "enforcement": "traffic_signals",
+    "man_made": "surveillance",
+    "surveillance": "traffic",
+    "surveillance:type": "camera"
+  }
+},
+{
+  "type": "node",
+  "id": 14433076408,
+  "lat": 43.2624829,
+  "lon": -2.9496826,
+  "tags": {
+    "camera:direction": "305",
+    "camera:type": "fixed",
+    "enforcement": "traffic_signals",
+    "man_made": "surveillance",
+    "surveillance": "traffic",
+    "surveillance:type": "camera"
+  }
+},
+{
+  "type": "relation",
+  "id": 2193803,
+  "bounds": {
+    "minlat": 43.3213141,
+    "minlon": -1.9486258,
+    "maxlat": 43.3213141,
+    "maxlon": -1.9486258
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 293468997,
+      "role": "device",
+      "lat": 43.3213141,
+      "lon": -1.9486258
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 3163626,
+  "bounds": {
+    "minlat": 43.0120938,
+    "minlon": -7.5627096,
+    "maxlat": 43.0123540,
+    "maxlon": -7.5624856
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2431322616,
+      "role": "from",
+      "lat": 43.0123540,
+      "lon": -7.5624856
+    },
+    {
+      "type": "node",
+      "ref": 992000483,
+      "role": "device",
+      "lat": 43.0123146,
+      "lon": -7.5625206
+    },
+    {
+      "type": "node",
+      "ref": 950975690,
+      "role": "to",
+      "lat": 43.0120938,
+      "lon": -7.5627096
+    },
+    {
+      "type": "node",
+      "ref": 950975690,
+      "role": "force",
+      "lat": 43.0120938,
+      "lon": -7.5627096
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "note": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 4168245,
+  "bounds": {
+    "minlat": 41.3940618,
+    "minlon": 2.1628508,
+    "maxlat": 41.3942764,
+    "maxlon": 2.1631441
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 3170159039,
+      "role": "from",
+      "lat": 41.3942764,
+      "lon": 2.1631441
+    },
+    {
+      "type": "node",
+      "ref": 442540239,
+      "role": "to",
+      "lat": 41.3940618,
+      "lon": 2.1628508
+    },
+    {
+      "type": "node",
+      "ref": 992005081,
+      "role": "device",
+      "lat": 41.3942600,
+      "lon": 2.1631200
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 4287508,
+  "bounds": {
+    "minlat": 40.4940202,
+    "minlon": -3.7176534,
+    "maxlat": 40.4942636,
+    "maxlon": -3.7174031
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 3242227991,
+      "role": "from",
+      "lat": 40.4940202,
+      "lon": -3.7174031
+    },
+    {
+      "type": "node",
+      "ref": 1695868280,
+      "role": "device",
+      "lat": 40.4940312,
+      "lon": -3.7174142
+    },
+    {
+      "type": "node",
+      "ref": 3242227992,
+      "role": "to",
+      "lat": 40.4942636,
+      "lon": -3.7176534
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "name": "Cámara Semaforo",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 6317293,
+  "bounds": {
+    "minlat": 40.4382185,
+    "minlon": -3.7245232,
+    "maxlat": 40.4383193,
+    "maxlon": -3.7243876
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 264097171,
+      "role": "from",
+      "lat": 40.4383193,
+      "lon": -3.7245232
+    },
+    {
+      "type": "node",
+      "ref": 992003252,
+      "role": "device",
+      "lat": 40.4382185,
+      "lon": -3.7243876
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "name": "VAO Moto-Bus DIR Centro",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 6317299,
+  "bounds": {
+    "minlat": 40.5434808,
+    "minlon": -3.6084316,
+    "maxlat": 40.5446511,
+    "maxlon": -3.6084199
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992007078,
+      "role": "device",
+      "lat": 40.5434808,
+      "lon": -3.6084199
+    },
+    {
+      "type": "node",
+      "ref": 60447210,
+      "role": "from",
+      "lat": 40.5446511,
+      "lon": -3.6084316
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 6319066,
+  "bounds": {
+    "minlat": 40.4523834,
+    "minlon": -3.7828765,
+    "maxlat": 40.4524550,
+    "maxlon": -3.7823402
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 8909647627,
+      "role": "from",
+      "lat": 40.4523834,
+      "lon": -3.7828765
+    },
+    {
+      "type": "node",
+      "ref": 25695618,
+      "role": "to",
+      "lat": 40.4524550,
+      "lon": -3.7823402
+    },
+    {
+      "type": "node",
+      "ref": 1552560377,
+      "role": "device",
+      "lat": 40.4524316,
+      "lon": -3.7825412
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 6343446,
+  "bounds": {
+    "minlat": 40.5962767,
+    "minlon": -3.4977330,
+    "maxlat": 40.5963825,
+    "maxlon": -3.4977244
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 4258221018,
+      "role": "from",
+      "lat": 40.5962767,
+      "lon": -3.4977330
+    },
+    {
+      "type": "node",
+      "ref": 4258221018,
+      "role": "device",
+      "lat": 40.5962767,
+      "lon": -3.4977330
+    },
+    {
+      "type": "node",
+      "ref": 311948086,
+      "role": "to",
+      "lat": 40.5963825,
+      "lon": -3.4977244
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 6343447,
+  "bounds": {
+    "minlat": 40.5963739,
+    "minlon": -3.4977244,
+    "maxlat": 40.5963825,
+    "maxlon": -3.4976403
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 4258221019,
+      "role": "from",
+      "lat": 40.5963739,
+      "lon": -3.4976403
+    },
+    {
+      "type": "node",
+      "ref": 4258221019,
+      "role": "device",
+      "lat": 40.5963739,
+      "lon": -3.4976403
+    },
+    {
+      "type": "node",
+      "ref": 311948086,
+      "role": "to",
+      "lat": 40.5963825,
+      "lon": -3.4977244
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 6343547,
+  "bounds": {
+    "minlat": 42.9974721,
+    "minlon": -4.1394387,
+    "maxlat": 42.9974721,
+    "maxlon": -4.1394387
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 670856743,
+      "role": "to",
+      "lat": 42.9974721,
+      "lon": -4.1394387
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 6609099,
+  "bounds": {
+    "minlat": 43.2542335,
+    "minlon": -5.7778218,
+    "maxlat": 43.2545181,
+    "maxlon": -5.7777984
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 4417423435,
+      "role": "from",
+      "lat": 43.2542335,
+      "lon": -5.7778218
+    },
+    {
+      "type": "node",
+      "ref": 3014469549,
+      "role": "force",
+      "lat": 43.2545181,
+      "lon": -5.7777984
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 7214114,
+  "bounds": {
+    "minlat": 42.5914433,
+    "minlon": -5.5649641,
+    "maxlat": 42.5916755,
+    "maxlon": -5.5645511
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 3384420946,
+      "role": "device",
+      "lat": 42.5914613,
+      "lon": -5.5645799
+    },
+    {
+      "type": "node",
+      "ref": 3384420943,
+      "role": "to",
+      "lat": 42.5914433,
+      "lon": -5.5645511
+    },
+    {
+      "type": "node",
+      "ref": 2315627743,
+      "role": "from",
+      "lat": 42.5916755,
+      "lon": -5.5649641
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 8467264,
+  "bounds": {
+    "minlat": 40.3528285,
+    "minlon": -3.8259386,
+    "maxlat": 40.3529571,
+    "maxlon": -3.8254021
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 5777302415,
+      "role": "to",
+      "lat": 40.3528285,
+      "lon": -3.8259386
+    },
+    {
+      "type": "node",
+      "ref": 5777302417,
+      "role": "device",
+      "lat": 40.3529018,
+      "lon": -3.8256331
+    },
+    {
+      "type": "node",
+      "ref": 5777302416,
+      "role": "from",
+      "lat": 40.3529571,
+      "lon": -3.8254021
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 9703752,
+  "bounds": {
+    "minlat": 41.6350184,
+    "minlon": -4.7190296,
+    "maxlat": 41.6362982,
+    "maxlon": -4.7184775
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992001214,
+      "role": "device",
+      "lat": 41.6361983,
+      "lon": -4.7184775
+    },
+    {
+      "type": "node",
+      "ref": 1513488709,
+      "role": "from",
+      "lat": 41.6350184,
+      "lon": -4.7190296
+    },
+    {
+      "type": "node",
+      "ref": 11232693137,
+      "role": "to",
+      "lat": 41.6362982,
+      "lon": -4.7185147
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 9703753,
+  "bounds": {
+    "minlat": 41.6444142,
+    "minlon": -4.7346021,
+    "maxlat": 41.6451605,
+    "maxlon": -4.7336470
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992007151,
+      "role": "device",
+      "lat": 41.6445400,
+      "lon": -4.7344700
+    },
+    {
+      "type": "node",
+      "ref": 247492000,
+      "role": "from",
+      "lat": 41.6451605,
+      "lon": -4.7336470
+    },
+    {
+      "type": "node",
+      "ref": 3059024652,
+      "role": "to",
+      "lat": 41.6444142,
+      "lon": -4.7346021
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 9703754,
+  "bounds": {
+    "minlat": 41.6534738,
+    "minlon": -4.7317306,
+    "maxlat": 41.6536147,
+    "maxlon": -4.7301524
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992000853,
+      "role": "device",
+      "lat": 41.6535326,
+      "lon": -4.7302565
+    },
+    {
+      "type": "node",
+      "ref": 5913812925,
+      "role": "from",
+      "lat": 41.6536147,
+      "lon": -4.7317306
+    },
+    {
+      "type": "node",
+      "ref": 11133060815,
+      "role": "to",
+      "lat": 41.6534738,
+      "lon": -4.7301524
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 9703759,
+  "bounds": {
+    "minlat": 41.6485668,
+    "minlon": -4.7405049,
+    "maxlat": 41.6504649,
+    "maxlon": -4.7393749
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006919,
+      "role": "device",
+      "lat": 41.6503142,
+      "lon": -4.7395227
+    },
+    {
+      "type": "node",
+      "ref": 26642378,
+      "role": "from",
+      "lat": 41.6485880,
+      "lon": -4.7405049
+    },
+    {
+      "type": "node",
+      "ref": 865338561,
+      "role": "from",
+      "lat": 41.6485668,
+      "lon": -4.7404422
+    },
+    {
+      "type": "node",
+      "ref": 959847979,
+      "role": "to",
+      "lat": 41.6504649,
+      "lon": -4.7393749
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 9704754,
+  "bounds": {
+    "minlat": 41.6361983,
+    "minlon": -4.7185147,
+    "maxlat": 41.6370845,
+    "maxlon": -4.7180584
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992001214,
+      "role": "device",
+      "lat": 41.6361983,
+      "lon": -4.7184775
+    },
+    {
+      "type": "node",
+      "ref": 273510206,
+      "role": "from",
+      "lat": 41.6370845,
+      "lon": -4.7180584
+    },
+    {
+      "type": "node",
+      "ref": 11232693137,
+      "role": "to",
+      "lat": 41.6362982,
+      "lon": -4.7185147
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 9704877,
+  "bounds": {
+    "minlat": 41.6701482,
+    "minlon": -4.7364269,
+    "maxlat": 41.6725298,
+    "maxlon": -4.7363477
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992005554,
+      "role": "device",
+      "lat": 41.6702400,
+      "lon": -4.7364269
+    },
+    {
+      "type": "node",
+      "ref": 1172802262,
+      "role": "from",
+      "lat": 41.6725298,
+      "lon": -4.7364169
+    },
+    {
+      "type": "node",
+      "ref": 1172802281,
+      "role": "to",
+      "lat": 41.6701482,
+      "lon": -4.7363477
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 10257982,
+  "bounds": {
+    "minlat": 40.4384808,
+    "minlon": -3.7004993,
+    "maxlat": 40.4384808,
+    "maxlon": -3.7004993
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2283361212,
+      "role": "device",
+      "lat": 40.4384808,
+      "lon": -3.7004993
+    },
+    {
+      "type": "node",
+      "ref": 2283361212,
+      "role": "from",
+      "lat": 40.4384808,
+      "lon": -3.7004993
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 10551095,
+  "bounds": {
+    "minlat": 40.5378598,
+    "minlon": -3.6430364,
+    "maxlat": 40.5379436,
+    "maxlon": -3.6428422
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 7112945643,
+      "role": "from",
+      "lat": 40.5378598,
+      "lon": -3.6428422
+    },
+    {
+      "type": "node",
+      "ref": 3015095098,
+      "role": "device",
+      "lat": 40.5379436,
+      "lon": -3.6430364
+    },
+    {
+      "type": "node",
+      "ref": 3015095098,
+      "role": "to",
+      "lat": 40.5379436,
+      "lon": -3.6430364
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 10551097,
+  "bounds": {
+    "minlat": 40.5378800,
+    "minlon": -3.6432740,
+    "maxlat": 40.5379597,
+    "maxlon": -3.6430832
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 7112945645,
+      "role": "from",
+      "lat": 40.5379597,
+      "lon": -3.6432740
+    },
+    {
+      "type": "node",
+      "ref": 3015103519,
+      "role": "device",
+      "lat": 40.5378800,
+      "lon": -3.6430832
+    },
+    {
+      "type": "node",
+      "ref": 3015103519,
+      "role": "to",
+      "lat": 40.5378800,
+      "lon": -3.6430832
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 10554960,
+  "bounds": {
+    "minlat": 40.5440592,
+    "minlon": -3.6430798,
+    "maxlat": 40.5447168,
+    "maxlon": -3.6416605
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 257536674,
+      "role": "from",
+      "lat": 40.5440592,
+      "lon": -3.6416605
+    },
+    {
+      "type": "node",
+      "ref": 13072326360,
+      "role": "to",
+      "lat": 40.5447168,
+      "lon": -3.6430798
+    },
+    {
+      "type": "node",
+      "ref": 13072326359,
+      "role": "device",
+      "lat": 40.5446954,
+      "lon": -3.6427956
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 10746809,
+  "bounds": {
+    "minlat": 42.8716904,
+    "minlon": -8.5516792,
+    "maxlat": 42.8719605,
+    "maxlon": -8.5512969
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 1272130019,
+      "role": "from",
+      "lat": 42.8716904,
+      "lon": -8.5512969
+    },
+    {
+      "type": "node",
+      "ref": 7238616195,
+      "role": "device",
+      "lat": 42.8718298,
+      "lon": -8.5514941
+    },
+    {
+      "type": "node",
+      "ref": 1183392622,
+      "role": "to",
+      "lat": 42.8719605,
+      "lon": -8.5516792
+    },
+    {
+      "type": "node",
+      "ref": 5347156783,
+      "role": "force",
+      "lat": 42.8719295,
+      "lon": -8.5516351
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 11026131,
+  "bounds": {
+    "minlat": 37.3390184,
+    "minlon": -6.1336877,
+    "maxlat": 37.3390393,
+    "maxlon": -6.1334689
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 7435096507,
+      "role": "device",
+      "lat": 37.3390184,
+      "lon": -6.1336877
+    },
+    {
+      "type": "node",
+      "ref": 7435096508,
+      "role": "from",
+      "lat": 37.3390393,
+      "lon": -6.1334689
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 12024326,
+  "bounds": {
+    "minlat": 41.7652922,
+    "minlon": -2.4624177,
+    "maxlat": 41.7658231,
+    "maxlon": -2.4618834
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13174562209,
+      "role": "from",
+      "lat": 41.7652922,
+      "lon": -2.4624177
+    },
+    {
+      "type": "node",
+      "ref": 8231259010,
+      "role": "to",
+      "lat": 41.7658231,
+      "lon": -2.4618834
+    },
+    {
+      "type": "node",
+      "ref": 992001901,
+      "role": "device",
+      "lat": 41.7657000,
+      "lon": -2.4620500
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "maxspeed": "30",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 12860584,
+  "bounds": {
+    "minlat": 40.4619903,
+    "minlon": -3.6898020,
+    "maxlat": 40.4621808,
+    "maxlon": -3.6897882
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006022,
+      "role": "from",
+      "lat": 40.4621808,
+      "lon": -3.6897882
+    },
+    {
+      "type": "node",
+      "ref": 992006022,
+      "role": "device",
+      "lat": 40.4621808,
+      "lon": -3.6897882
+    },
+    {
+      "type": "node",
+      "ref": 1738553326,
+      "role": "to",
+      "lat": 40.4619903,
+      "lon": -3.6898020
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "name": "Cámara Semaforo",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 12863024,
+  "bounds": {
+    "minlat": 40.4399514,
+    "minlon": -3.7103992,
+    "maxlat": 40.4400700,
+    "maxlon": -3.7100900
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992000599,
+      "role": "from",
+      "lat": 40.4400700,
+      "lon": -3.7100900
+    },
+    {
+      "type": "node",
+      "ref": 992000599,
+      "role": "device",
+      "lat": 40.4400700,
+      "lon": -3.7100900
+    },
+    {
+      "type": "node",
+      "ref": 4311812558,
+      "role": "to",
+      "lat": 40.4399514,
+      "lon": -3.7103992
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "name": "Cámara Semaforo",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 13012193,
+  "bounds": {
+    "minlat": 40.4346927,
+    "minlon": -3.6752077,
+    "maxlat": 40.4353998,
+    "maxlon": -3.6744580
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 8945451796,
+      "role": "from",
+      "lat": 40.4346927,
+      "lon": -3.6744580
+    },
+    {
+      "type": "node",
+      "ref": 992004564,
+      "role": "force",
+      "lat": 40.4351825,
+      "lon": -3.6750702
+    },
+    {
+      "type": "node",
+      "ref": 1505106064,
+      "role": "device",
+      "lat": 40.4353998,
+      "lon": -3.6752077
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "name": "Cámara Semaforo",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 13088416,
+  "bounds": {
+    "minlat": 42.8914375,
+    "minlon": -8.5336944,
+    "maxlat": 42.8917633,
+    "maxlon": -8.5334665
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 9005354368,
+      "role": "device",
+      "lat": 42.8917633,
+      "lon": -8.5334665
+    },
+    {
+      "type": "node",
+      "ref": 9005354367,
+      "role": "from",
+      "lat": 42.8914375,
+      "lon": -8.5336944
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 13128211,
+  "bounds": {
+    "minlat": 42.5970291,
+    "minlon": -5.5795401,
+    "maxlat": 42.5984306,
+    "maxlon": -5.5782686
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12360445637,
+      "role": "from",
+      "lat": 42.5970291,
+      "lon": -5.5782686
+    },
+    {
+      "type": "node",
+      "ref": 4880580289,
+      "role": "to",
+      "lat": 42.5984306,
+      "lon": -5.5795401
+    },
+    {
+      "type": "node",
+      "ref": 7936773336,
+      "role": "device",
+      "lat": 42.5982876,
+      "lon": -5.5794111
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 13128212,
+  "bounds": {
+    "minlat": 42.5985033,
+    "minlon": -5.5716950,
+    "maxlat": 42.5997549,
+    "maxlon": -5.5715874
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 9036237853,
+      "role": "device",
+      "lat": 42.5986653,
+      "lon": -5.5716690
+    },
+    {
+      "type": "node",
+      "ref": 11212634534,
+      "role": "to",
+      "lat": 42.5985033,
+      "lon": -5.5716950
+    },
+    {
+      "type": "node",
+      "ref": 12360445638,
+      "role": "from",
+      "lat": 42.5997549,
+      "lon": -5.5715874
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 13128213,
+  "bounds": {
+    "minlat": 42.5925605,
+    "minlon": -5.5681399,
+    "maxlat": 42.5929714,
+    "maxlon": -5.5670633
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 593714611,
+      "role": "from",
+      "lat": 42.5925605,
+      "lon": -5.5670633
+    },
+    {
+      "type": "node",
+      "ref": 2423229930,
+      "role": "to",
+      "lat": 42.5929714,
+      "lon": -5.5681399
+    },
+    {
+      "type": "node",
+      "ref": 9036237854,
+      "role": "device",
+      "lat": 42.5929072,
+      "lon": -5.5679782
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 13128214,
+  "bounds": {
+    "minlat": 42.5959830,
+    "minlon": -5.5806537,
+    "maxlat": 42.5968291,
+    "maxlon": -5.5802326
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 288562888,
+      "role": "from",
+      "lat": 42.5968291,
+      "lon": -5.5806537
+    },
+    {
+      "type": "node",
+      "ref": 12354061237,
+      "role": "device",
+      "lat": 42.5960738,
+      "lon": -5.5802728
+    },
+    {
+      "type": "node",
+      "ref": 9036237902,
+      "role": "to",
+      "lat": 42.5959830,
+      "lon": -5.5802326
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 13365644,
+  "bounds": {
+    "minlat": 40.4069668,
+    "minlon": -3.6727781,
+    "maxlat": 40.4069668,
+    "maxlon": -3.6727781
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 30902625,
+      "role": "from",
+      "lat": 40.4069668,
+      "lon": -3.6727781
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 13382686,
+  "bounds": {
+    "minlat": 41.6075722,
+    "minlon": 0.6178065,
+    "maxlat": 41.6078372,
+    "maxlon": 0.6180748
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 1211826880,
+      "role": "from",
+      "lat": 41.6077182,
+      "lon": 0.6179026
+    },
+    {
+      "type": "node",
+      "ref": 2726235314,
+      "role": "device",
+      "lat": 41.6075722,
+      "lon": 0.6180748
+    },
+    {
+      "type": "node",
+      "ref": 974694491,
+      "role": "to",
+      "lat": 41.6078372,
+      "lon": 0.6178065
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 13576201,
+  "bounds": {
+    "minlat": 40.4203566,
+    "minlon": -3.6253800,
+    "maxlat": 40.4205888,
+    "maxlon": -3.6252146
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992005577,
+      "role": "from",
+      "lat": 40.4203566,
+      "lon": -3.6252146
+    },
+    {
+      "type": "node",
+      "ref": 1425989455,
+      "role": "device",
+      "lat": 40.4205888,
+      "lon": -3.6253800
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "name": "Foto-rojo",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 14170052,
+  "bounds": {
+    "minlat": 28.4537425,
+    "minlon": -16.2781490,
+    "maxlat": 28.4540728,
+    "maxlon": -16.2780922
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 9762433705,
+      "role": "from",
+      "lat": 28.4540728,
+      "lon": -16.2781119
+    },
+    {
+      "type": "node",
+      "ref": 9762433704,
+      "role": "device",
+      "lat": 28.4539706,
+      "lon": -16.2781490
+    },
+    {
+      "type": "node",
+      "ref": 9762433702,
+      "role": "to",
+      "lat": 28.4537425,
+      "lon": -16.2780922
+    },
+    {
+      "type": "node",
+      "ref": 9762433703,
+      "role": "force",
+      "lat": 28.4538116,
+      "lon": -16.2780963
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 14170065,
+  "bounds": {
+    "minlat": 28.4635035,
+    "minlon": -16.2572918,
+    "maxlat": 28.4635692,
+    "maxlon": -16.2565639
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 9762492802,
+      "role": "from",
+      "lat": 28.4635373,
+      "lon": -16.2572918
+    },
+    {
+      "type": "node",
+      "ref": 9762492800,
+      "role": "device",
+      "lat": 28.4635035,
+      "lon": -16.2569497
+    },
+    {
+      "type": "node",
+      "ref": 270898753,
+      "role": "to",
+      "lat": 28.4635692,
+      "lon": -16.2565639
+    },
+    {
+      "type": "node",
+      "ref": 9762492801,
+      "role": "force",
+      "lat": 28.4635577,
+      "lon": -16.2567995
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 14708002,
+  "bounds": {
+    "minlat": 41.6129811,
+    "minlon": 0.6196341,
+    "maxlat": 41.6133243,
+    "maxlon": 0.6196890
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10111273239,
+      "role": "device",
+      "lat": 41.6133243,
+      "lon": 0.6196890
+    },
+    {
+      "type": "node",
+      "ref": 9446235367,
+      "role": "from",
+      "lat": 41.6130783,
+      "lon": 0.6196842
+    },
+    {
+      "type": "node",
+      "ref": 431622387,
+      "role": "to",
+      "lat": 41.6129811,
+      "lon": 0.6196341
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 14708006,
+  "bounds": {
+    "minlat": 41.6226935,
+    "minlon": 0.6274524,
+    "maxlat": 41.6229324,
+    "maxlon": 0.6279918
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10111325628,
+      "role": "device",
+      "lat": 41.6229324,
+      "lon": 0.6274524
+    },
+    {
+      "type": "node",
+      "ref": 9236063875,
+      "role": "from",
+      "lat": 41.6228284,
+      "lon": 0.6277493
+    },
+    {
+      "type": "node",
+      "ref": 436269448,
+      "role": "to",
+      "lat": 41.6226935,
+      "lon": 0.6279918
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 14708015,
+  "bounds": {
+    "minlat": 41.6117771,
+    "minlon": 0.6316600,
+    "maxlat": 41.6119941,
+    "maxlon": 0.6319185
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10111334263,
+      "role": "device",
+      "lat": 41.6117771,
+      "lon": 0.6319185
+    },
+    {
+      "type": "node",
+      "ref": 10111334262,
+      "role": "from",
+      "lat": 41.6119096,
+      "lon": 0.6317503
+    },
+    {
+      "type": "node",
+      "ref": 471424230,
+      "role": "to",
+      "lat": 41.6119941,
+      "lon": 0.6316600
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 14926126,
+  "bounds": {
+    "minlat": 40.3840700,
+    "minlon": -3.7600092,
+    "maxlat": 40.3842669,
+    "maxlon": -3.7597700
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992004915,
+      "role": "device",
+      "lat": 40.3840700,
+      "lon": -3.7597700
+    },
+    {
+      "type": "node",
+      "ref": 305757335,
+      "role": "from",
+      "lat": 40.3842269,
+      "lon": -3.7599601
+    },
+    {
+      "type": "node",
+      "ref": 9444464515,
+      "role": "to",
+      "lat": 40.3842669,
+      "lon": -3.7600092
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15037252,
+  "bounds": {
+    "minlat": 40.4154827,
+    "minlon": -3.6950037,
+    "maxlat": 40.4155130,
+    "maxlon": -3.6948691
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10281934902,
+      "role": "from",
+      "lat": 40.4154827,
+      "lon": -3.6948691
+    },
+    {
+      "type": "node",
+      "ref": 1416249515,
+      "role": "device",
+      "lat": 40.4155130,
+      "lon": -3.6950037
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15037253,
+  "bounds": {
+    "minlat": 40.4154636,
+    "minlon": -3.6951934,
+    "maxlat": 40.4155096,
+    "maxlon": -3.6950339
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10281934903,
+      "role": "from",
+      "lat": 40.4155096,
+      "lon": -3.6951934
+    },
+    {
+      "type": "node",
+      "ref": 1416249502,
+      "role": "device",
+      "lat": 40.4154636,
+      "lon": -3.6950339
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15051321,
+  "bounds": {
+    "minlat": 40.4107358,
+    "minlon": -3.6550971,
+    "maxlat": 40.4107377,
+    "maxlon": -3.6547869
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006700,
+      "role": "from",
+      "lat": 40.4107358,
+      "lon": -3.6547869
+    },
+    {
+      "type": "node",
+      "ref": 6429217789,
+      "role": "device",
+      "lat": 40.4107377,
+      "lon": -3.6550971
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15434700,
+  "bounds": {
+    "minlat": 37.3960060,
+    "minlon": -6.0125143,
+    "maxlat": 37.3962036,
+    "maxlon": -6.0124010
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992004571,
+      "role": "device",
+      "lat": 37.3960871,
+      "lon": -6.0125143
+    },
+    {
+      "type": "node",
+      "ref": 10607864010,
+      "role": "to",
+      "lat": 37.3962036,
+      "lon": -6.0124010
+    },
+    {
+      "type": "node",
+      "ref": 10607864043,
+      "role": "from",
+      "lat": 37.3960060,
+      "lon": -6.0124538
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15555495,
+  "bounds": {
+    "minlat": 43.3659129,
+    "minlon": -5.8425200,
+    "maxlat": 43.3659700,
+    "maxlon": -5.8424171
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378267324,
+      "role": "from",
+      "lat": 43.3659700,
+      "lon": -5.8425200
+    },
+    {
+      "type": "node",
+      "ref": 4675630023,
+      "role": "device",
+      "lat": 43.3659129,
+      "lon": -5.8424171
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15657782,
+  "bounds": {
+    "minlat": 42.3429958,
+    "minlon": -3.6865617,
+    "maxlat": 42.3430490,
+    "maxlon": -3.6863047
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 988741840,
+      "role": "from",
+      "lat": 42.3430117,
+      "lon": -3.6865617
+    },
+    {
+      "type": "node",
+      "ref": 4648236986,
+      "role": "to",
+      "lat": 42.3430490,
+      "lon": -3.6863047
+    },
+    {
+      "type": "node",
+      "ref": 992001666,
+      "role": "device",
+      "lat": 42.3429958,
+      "lon": -3.6864518
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15657783,
+  "bounds": {
+    "minlat": 42.3490280,
+    "minlon": -3.6769062,
+    "maxlat": 42.3492388,
+    "maxlon": -3.6765267
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 5267910042,
+      "role": "from",
+      "lat": 42.3492388,
+      "lon": -3.6765267
+    },
+    {
+      "type": "node",
+      "ref": 582008606,
+      "role": "to",
+      "lat": 42.3490280,
+      "lon": -3.6769062
+    },
+    {
+      "type": "node",
+      "ref": 992005799,
+      "role": "device",
+      "lat": 42.3491113,
+      "lon": -3.6768223
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15657784,
+  "bounds": {
+    "minlat": 42.3462483,
+    "minlon": -3.6818007,
+    "maxlat": 42.3466979,
+    "maxlon": -3.6809950
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 611671825,
+      "role": "from",
+      "lat": 42.3462483,
+      "lon": -3.6818007
+    },
+    {
+      "type": "node",
+      "ref": 582009822,
+      "role": "to",
+      "lat": 42.3466979,
+      "lon": -3.6809950
+    },
+    {
+      "type": "node",
+      "ref": 4401889402,
+      "role": "device",
+      "lat": 42.3465666,
+      "lon": -3.6811282
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15657785,
+  "bounds": {
+    "minlat": 42.3491887,
+    "minlon": -3.6888882,
+    "maxlat": 42.3496352,
+    "maxlon": -3.6886632
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 611671829,
+      "role": "from",
+      "lat": 42.3491887,
+      "lon": -3.6886632
+    },
+    {
+      "type": "node",
+      "ref": 582020716,
+      "role": "to",
+      "lat": 42.3496352,
+      "lon": -3.6888882
+    },
+    {
+      "type": "node",
+      "ref": 992001054,
+      "role": "device",
+      "lat": 42.3493970,
+      "lon": -3.6887183
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15657786,
+  "bounds": {
+    "minlat": 42.3469135,
+    "minlon": -3.6877998,
+    "maxlat": 42.3472094,
+    "maxlon": -3.6876406
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 724169073,
+      "role": "from",
+      "lat": 42.3472094,
+      "lon": -3.6877998
+    },
+    {
+      "type": "node",
+      "ref": 287727675,
+      "role": "to",
+      "lat": 42.3469135,
+      "lon": -3.6876406
+    },
+    {
+      "type": "node",
+      "ref": 992004356,
+      "role": "device",
+      "lat": 42.3469738,
+      "lon": -3.6877368
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15657787,
+  "bounds": {
+    "minlat": 42.3492333,
+    "minlon": -3.6963213,
+    "maxlat": 42.3495922,
+    "maxlon": -3.6961329
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13181272365,
+      "role": "from",
+      "lat": 42.3492333,
+      "lon": -3.6963213
+    },
+    {
+      "type": "node",
+      "ref": 2041269202,
+      "role": "to",
+      "lat": 42.3495922,
+      "lon": -3.6961592
+    },
+    {
+      "type": "node",
+      "ref": 992000396,
+      "role": "device",
+      "lat": 42.3494509,
+      "lon": -3.6961329
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15848107,
+  "bounds": {
+    "minlat": 37.9071697,
+    "minlon": -4.7873491,
+    "maxlat": 37.9072963,
+    "maxlon": -4.7872426
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10891988348,
+      "role": "from",
+      "lat": 37.9072684,
+      "lon": -4.7872426
+    },
+    {
+      "type": "node",
+      "ref": 10891988347,
+      "role": "to",
+      "lat": 37.9071697,
+      "lon": -4.7873491
+    },
+    {
+      "type": "node",
+      "ref": 7499329427,
+      "role": "device",
+      "lat": 37.9072963,
+      "lon": -4.7872784
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 15848108,
+  "bounds": {
+    "minlat": 37.9144381,
+    "minlon": -4.7853322,
+    "maxlat": 37.9145235,
+    "maxlon": -4.7852629
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10891988350,
+      "role": "from",
+      "lat": 37.9145228,
+      "lon": -4.7852682
+    },
+    {
+      "type": "node",
+      "ref": 9757953611,
+      "role": "device",
+      "lat": 37.9145235,
+      "lon": -4.7853322
+    },
+    {
+      "type": "node",
+      "ref": 10891988349,
+      "role": "to",
+      "lat": 37.9144381,
+      "lon": -4.7852629
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16176610,
+  "bounds": {
+    "minlat": 40.5886950,
+    "minlon": -4.1293978,
+    "maxlat": 40.5887306,
+    "maxlon": -4.1293153
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 11099871345,
+      "role": "device",
+      "lat": 40.5887306,
+      "lon": -4.1293153
+    },
+    {
+      "type": "node",
+      "ref": 11099871346,
+      "role": "from",
+      "lat": 40.5886950,
+      "lon": -4.1293978
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16176611,
+  "bounds": {
+    "minlat": 40.5887306,
+    "minlon": -4.1293853,
+    "maxlat": 40.5888751,
+    "maxlon": -4.1293153
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 11099871345,
+      "role": "device",
+      "lat": 40.5887306,
+      "lon": -4.1293153
+    },
+    {
+      "type": "node",
+      "ref": 9338950290,
+      "role": "from",
+      "lat": 40.5888751,
+      "lon": -4.1293853
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16216726,
+  "bounds": {
+    "minlat": 42.8420195,
+    "minlon": -2.6664117,
+    "maxlat": 42.8420605,
+    "maxlon": -2.6664006
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 6563311329,
+      "role": "from",
+      "lat": 42.8420195,
+      "lon": -2.6664117
+    },
+    {
+      "type": "node",
+      "ref": 2499175761,
+      "role": "device",
+      "lat": 42.8420605,
+      "lon": -2.6664006
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16216727,
+  "bounds": {
+    "minlat": 42.8501777,
+    "minlon": -2.6809823,
+    "maxlat": 42.8503207,
+    "maxlon": -2.6809429
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 4898209468,
+      "role": "from",
+      "lat": 42.8503207,
+      "lon": -2.6809429
+    },
+    {
+      "type": "node",
+      "ref": 3225131224,
+      "role": "device",
+      "lat": 42.8501777,
+      "lon": -2.6809823
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16216728,
+  "bounds": {
+    "minlat": 42.8495242,
+    "minlon": -2.6781559,
+    "maxlat": 42.8495646,
+    "maxlon": -2.6781437
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 5583158435,
+      "role": "from",
+      "lat": 42.8495242,
+      "lon": -2.6781559
+    },
+    {
+      "type": "node",
+      "ref": 2561668260,
+      "role": "device",
+      "lat": 42.8495646,
+      "lon": -2.6781437
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16216729,
+  "bounds": {
+    "minlat": 42.8473271,
+    "minlon": -2.6820653,
+    "maxlat": 42.8473580,
+    "maxlon": -2.6819743
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 11125023690,
+      "role": "from",
+      "lat": 42.8473580,
+      "lon": -2.6820653
+    },
+    {
+      "type": "node",
+      "ref": 1257126729,
+      "role": "device",
+      "lat": 42.8473271,
+      "lon": -2.6819743
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16216730,
+  "bounds": {
+    "minlat": 42.8526906,
+    "minlon": -2.6876760,
+    "maxlat": 42.8527340,
+    "maxlon": -2.6876595
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2457861278,
+      "role": "from",
+      "lat": 42.8527340,
+      "lon": -2.6876595
+    },
+    {
+      "type": "node",
+      "ref": 599273608,
+      "role": "device",
+      "lat": 42.8526906,
+      "lon": -2.6876760
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16216736,
+  "bounds": {
+    "minlat": 42.8692677,
+    "minlon": -2.6593899,
+    "maxlat": 42.8694148,
+    "maxlon": -2.6593281
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10822848037,
+      "role": "from",
+      "lat": 42.8694148,
+      "lon": -2.6593281
+    },
+    {
+      "type": "node",
+      "ref": 2451604294,
+      "role": "device",
+      "lat": 42.8692677,
+      "lon": -2.6593899
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16225289,
+  "bounds": {
+    "minlat": 41.6235168,
+    "minlon": -4.7542980,
+    "maxlat": 41.6238339,
+    "maxlon": -4.7536677
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 269603218,
+      "role": "from",
+      "lat": 41.6238339,
+      "lon": -4.7542980
+    },
+    {
+      "type": "node",
+      "ref": 11238427275,
+      "role": "to",
+      "lat": 41.6235168,
+      "lon": -4.7536677
+    },
+    {
+      "type": "node",
+      "ref": 11133060819,
+      "role": "device",
+      "lat": 41.6236467,
+      "lon": -4.7538187
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16225290,
+  "bounds": {
+    "minlat": 41.6492247,
+    "minlon": -4.7185667,
+    "maxlat": 41.6502166,
+    "maxlon": -4.7178581
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992003298,
+      "role": "device",
+      "lat": 41.6493924,
+      "lon": -4.7184621
+    },
+    {
+      "type": "node",
+      "ref": 11133060814,
+      "role": "from",
+      "lat": 41.6502166,
+      "lon": -4.7178581
+    },
+    {
+      "type": "node",
+      "ref": 7037455337,
+      "role": "to",
+      "lat": 41.6492247,
+      "lon": -4.7185667
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16225291,
+  "bounds": {
+    "minlat": 41.6402141,
+    "minlon": -4.7121855,
+    "maxlat": 41.6419627,
+    "maxlon": -4.7105505
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378266906,
+      "role": "device",
+      "lat": 41.6417983,
+      "lon": -4.7121067
+    },
+    {
+      "type": "node",
+      "ref": 273467499,
+      "role": "from",
+      "lat": 41.6402141,
+      "lon": -4.7105505
+    },
+    {
+      "type": "node",
+      "ref": 2571647489,
+      "role": "to",
+      "lat": 41.6419627,
+      "lon": -4.7121855
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16316222,
+  "bounds": {
+    "minlat": 42.6086190,
+    "minlon": -5.5723422,
+    "maxlat": 42.6092325,
+    "maxlon": -5.5721178
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 299834963,
+      "role": "from",
+      "lat": 42.6086190,
+      "lon": -5.5723422
+    },
+    {
+      "type": "node",
+      "ref": 12354061236,
+      "role": "device",
+      "lat": 42.6092325,
+      "lon": -5.5721178
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16339889,
+  "bounds": {
+    "minlat": 40.3970472,
+    "minlon": -3.7155490,
+    "maxlat": 40.3972449,
+    "maxlon": -3.7154901
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 255243041,
+      "role": "device",
+      "lat": 40.3971948,
+      "lon": -3.7155490
+    },
+    {
+      "type": "node",
+      "ref": 8491672310,
+      "role": "from",
+      "lat": 40.3970472,
+      "lon": -3.7154901
+    },
+    {
+      "type": "node",
+      "ref": 11197407443,
+      "role": "to",
+      "lat": 40.3972449,
+      "lon": -3.7155265
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16378146,
+  "bounds": {
+    "minlat": 40.4544038,
+    "minlon": -3.6905554,
+    "maxlat": 40.4545535,
+    "maxlon": -3.6905436
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992005295,
+      "role": "from",
+      "lat": 40.4545535,
+      "lon": -3.6905436
+    },
+    {
+      "type": "node",
+      "ref": 1752467724,
+      "role": "device",
+      "lat": 40.4544038,
+      "lon": -3.6905554
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16381291,
+  "bounds": {
+    "minlat": 40.4711678,
+    "minlon": -3.7114828,
+    "maxlat": 40.4712735,
+    "maxlon": -3.7111711
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 3389130935,
+      "role": "from",
+      "lat": 40.4712735,
+      "lon": -3.7111711
+    },
+    {
+      "type": "node",
+      "ref": 2500840978,
+      "role": "device",
+      "lat": 40.4711678,
+      "lon": -3.7114828
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16381308,
+  "bounds": {
+    "minlat": 40.4797660,
+    "minlon": -3.7025562,
+    "maxlat": 40.4798306,
+    "maxlon": -3.7022101
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 1125438137,
+      "role": "device",
+      "lat": 40.4797660,
+      "lon": -3.7025562
+    },
+    {
+      "type": "node",
+      "ref": 11219391223,
+      "role": "from",
+      "lat": 40.4798306,
+      "lon": -3.7022101
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16381310,
+  "bounds": {
+    "minlat": 40.4804580,
+    "minlon": -3.7124763,
+    "maxlat": 40.4805580,
+    "maxlon": -3.7119683
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006655,
+      "role": "from",
+      "lat": 40.4805580,
+      "lon": -3.7119683
+    },
+    {
+      "type": "node",
+      "ref": 1115934387,
+      "role": "device",
+      "lat": 40.4804580,
+      "lon": -3.7124763
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16381311,
+  "bounds": {
+    "minlat": 40.4831795,
+    "minlon": -3.7140953,
+    "maxlat": 40.4832898,
+    "maxlon": -3.7135944
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 25693479,
+      "role": "from",
+      "lat": 40.4832898,
+      "lon": -3.7135944
+    },
+    {
+      "type": "node",
+      "ref": 2484900692,
+      "role": "device",
+      "lat": 40.4831795,
+      "lon": -3.7140953
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16381384,
+  "bounds": {
+    "minlat": 40.4892618,
+    "minlon": -3.7008805,
+    "maxlat": 40.4893201,
+    "maxlon": -3.7006884
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 25693410,
+      "role": "device",
+      "lat": 40.4893201,
+      "lon": -3.7006884
+    },
+    {
+      "type": "node",
+      "ref": 992002495,
+      "role": "from",
+      "lat": 40.4892618,
+      "lon": -3.7008805
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16456939,
+  "bounds": {
+    "minlat": 40.2997542,
+    "minlon": -3.7541342,
+    "maxlat": 40.3000806,
+    "maxlon": -3.7534013
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13180224098,
+      "role": "from",
+      "lat": 40.2997542,
+      "lon": -3.7541342
+    },
+    {
+      "type": "node",
+      "ref": 10983100928,
+      "role": "to",
+      "lat": 40.3000806,
+      "lon": -3.7534013
+    },
+    {
+      "type": "node",
+      "ref": 11010697125,
+      "role": "device",
+      "lat": 40.2999427,
+      "lon": -3.7537110
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16456940,
+  "bounds": {
+    "minlat": 40.3001342,
+    "minlon": -3.7532808,
+    "maxlat": 40.3004097,
+    "maxlon": -3.7526621
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13180224099,
+      "role": "from",
+      "lat": 40.3004097,
+      "lon": -3.7526621
+    },
+    {
+      "type": "node",
+      "ref": 11023279368,
+      "role": "device",
+      "lat": 40.3002164,
+      "lon": -3.7530962
+    },
+    {
+      "type": "node",
+      "ref": 10983100927,
+      "role": "to",
+      "lat": 40.3001342,
+      "lon": -3.7532808
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 16730803,
+  "bounds": {
+    "minlat": 37.3369636,
+    "minlon": -3.8324428,
+    "maxlat": 37.3370998,
+    "maxlon": -3.8324395
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10311264460,
+      "role": "from",
+      "lat": 37.3370998,
+      "lon": -3.8324428
+    },
+    {
+      "type": "node",
+      "ref": 10311264461,
+      "role": "device",
+      "lat": 37.3369636,
+      "lon": -3.8324395
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 17243318,
+  "bounds": {
+    "minlat": 40.3278271,
+    "minlon": -3.8381820,
+    "maxlat": 40.3281293,
+    "maxlon": -3.8373962
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 1001052927,
+      "role": "from",
+      "lat": 40.3278271,
+      "lon": -3.8381820
+    },
+    {
+      "type": "node",
+      "ref": 9825050439,
+      "role": "to",
+      "lat": 40.3281293,
+      "lon": -3.8373962
+    },
+    {
+      "type": "node",
+      "ref": 11645926408,
+      "role": "device",
+      "lat": 40.3280717,
+      "lon": -3.8375432
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 17826540,
+  "bounds": {
+    "minlat": 41.3626810,
+    "minlon": 2.0915181,
+    "maxlat": 41.3627270,
+    "maxlon": 2.0917588
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2683287683,
+      "role": "from",
+      "lat": 41.3627270,
+      "lon": 2.0915181
+    },
+    {
+      "type": "node",
+      "ref": 12047782644,
+      "role": "device",
+      "lat": 41.3627175,
+      "lon": 2.0915647
+    },
+    {
+      "type": "node",
+      "ref": 2689461734,
+      "role": "to",
+      "lat": 41.3626810,
+      "lon": 2.0917588
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 17881890,
+  "bounds": {
+    "minlat": 40.3695128,
+    "minlon": -3.7659111,
+    "maxlat": 40.3696757,
+    "maxlon": -3.7658149
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12077807768,
+      "role": "from",
+      "lat": 40.3695128,
+      "lon": -3.7658149
+    },
+    {
+      "type": "node",
+      "ref": 2048545622,
+      "role": "device",
+      "lat": 40.3696757,
+      "lon": -3.7659111
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 17908450,
+  "bounds": {
+    "minlat": 41.9874755,
+    "minlon": -5.4123527,
+    "maxlat": 41.9876046,
+    "maxlon": -5.4096086
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12092718189,
+      "role": "from",
+      "lat": 41.9876046,
+      "lon": -5.4123527
+    },
+    {
+      "type": "node",
+      "ref": 2378267008,
+      "role": "device",
+      "lat": 41.9874755,
+      "lon": -5.4098122
+    },
+    {
+      "type": "node",
+      "ref": 12092718190,
+      "role": "to",
+      "lat": 41.9875162,
+      "lon": -5.4096086
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 17928607,
+  "bounds": {
+    "minlat": 41.3657407,
+    "minlon": -4.5213635,
+    "maxlat": 41.3659272,
+    "maxlon": -4.5202456
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378266758,
+      "role": "device",
+      "lat": 41.3657407,
+      "lon": -4.5213635
+    },
+    {
+      "type": "node",
+      "ref": 2583445086,
+      "role": "from",
+      "lat": 41.3659272,
+      "lon": -4.5202456
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 17928608,
+  "bounds": {
+    "minlat": 41.3564829,
+    "minlon": -4.5468401,
+    "maxlat": 41.3576641,
+    "maxlon": -4.5435172
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378266745,
+      "role": "device",
+      "lat": 41.3576641,
+      "lon": -4.5435172
+    },
+    {
+      "type": "node",
+      "ref": 2582931201,
+      "role": "from",
+      "lat": 41.3564829,
+      "lon": -4.5468401
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 17932460,
+  "bounds": {
+    "minlat": 42.0114354,
+    "minlon": -4.5197207,
+    "maxlat": 42.0115522,
+    "maxlon": -4.5196255
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 5948927739,
+      "role": "device",
+      "lat": 42.0115522,
+      "lon": -4.5197207
+    },
+    {
+      "type": "node",
+      "ref": 12108267862,
+      "role": "from",
+      "lat": 42.0114354,
+      "lon": -4.5196255
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 17932461,
+  "bounds": {
+    "minlat": 42.0084006,
+    "minlon": -4.5364880,
+    "maxlat": 42.0085361,
+    "maxlon": -4.5363366
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2419148941,
+      "role": "device",
+      "lat": 42.0085361,
+      "lon": -4.5364880
+    },
+    {
+      "type": "node",
+      "ref": 12108267863,
+      "role": "from",
+      "lat": 42.0084006,
+      "lon": -4.5363366
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 17953703,
+  "bounds": {
+    "minlat": 41.4013049,
+    "minlon": -4.3120133,
+    "maxlat": 41.4013544,
+    "maxlon": -4.3119439
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12121806486,
+      "role": "device",
+      "lat": 41.4013049,
+      "lon": -4.3119439
+    },
+    {
+      "type": "node",
+      "ref": 12121806487,
+      "role": "from",
+      "lat": 41.4013544,
+      "lon": -4.3120133
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 18368233,
+  "bounds": {
+    "minlat": 41.6176400,
+    "minlon": 0.6347681,
+    "maxlat": 41.6177198,
+    "maxlon": 0.6348688
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12394389615,
+      "role": "device",
+      "lat": 41.6177058,
+      "lon": 0.6348512
+    },
+    {
+      "type": "node",
+      "ref": 10226097006,
+      "role": "from",
+      "lat": 41.6177198,
+      "lon": 0.6348688
+    },
+    {
+      "type": "node",
+      "ref": 3448411132,
+      "role": "to",
+      "lat": 41.6176400,
+      "lon": 0.6347681
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 18368234,
+  "bounds": {
+    "minlat": 41.6175067,
+    "minlon": 0.6347131,
+    "maxlat": 41.6175873,
+    "maxlon": 0.6348331
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12394389616,
+      "role": "device",
+      "lat": 41.6175120,
+      "lon": 0.6347210
+    },
+    {
+      "type": "node",
+      "ref": 10226097005,
+      "role": "from",
+      "lat": 41.6175067,
+      "lon": 0.6347131
+    },
+    {
+      "type": "node",
+      "ref": 7065791147,
+      "role": "to",
+      "lat": 41.6175873,
+      "lon": 0.6348331
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 18368235,
+  "bounds": {
+    "minlat": 41.6176400,
+    "minlon": 0.6345615,
+    "maxlat": 41.6177445,
+    "maxlon": 0.6347681
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12394389617,
+      "role": "device",
+      "lat": 41.6177445,
+      "lon": 0.6345615
+    },
+    {
+      "type": "node",
+      "ref": 10226097007,
+      "role": "from",
+      "lat": 41.6177313,
+      "lon": 0.6345876
+    },
+    {
+      "type": "node",
+      "ref": 3448411132,
+      "role": "to",
+      "lat": 41.6176400,
+      "lon": 0.6347681
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 18375567,
+  "bounds": {
+    "minlat": 43.2556942,
+    "minlon": -4.0652576,
+    "maxlat": 43.2558909,
+    "maxlon": -4.0622024
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 7199053207,
+      "role": "",
+      "lat": 43.2558654,
+      "lon": -4.0652222
+    },
+    {
+      "type": "node",
+      "ref": 972905843,
+      "role": "",
+      "lat": 43.2558909,
+      "lon": -4.0652576
+    },
+    {
+      "type": "node",
+      "ref": 6247998020,
+      "role": "",
+      "lat": 43.2556942,
+      "lon": -4.0622024
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "name": "Control semafórico del túnel",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 18730701,
+  "bounds": {
+    "minlat": 40.4227452,
+    "minlon": -3.6561062,
+    "maxlat": 40.4228319,
+    "maxlon": -3.6559944
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2065668377,
+      "role": "device",
+      "lat": 40.4227452,
+      "lon": -3.6561062
+    },
+    {
+      "type": "node",
+      "ref": 3262170481,
+      "role": "from",
+      "lat": 40.4228319,
+      "lon": -3.6559944
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 18955323,
+  "bounds": {
+    "minlat": 40.2207785,
+    "minlon": -3.1550627,
+    "maxlat": 40.2219770,
+    "maxlon": -3.1534824
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12736058897,
+      "role": "device",
+      "lat": 40.2217878,
+      "lon": -3.1535722
+    },
+    {
+      "type": "node",
+      "ref": 10092169812,
+      "role": "to",
+      "lat": 40.2219770,
+      "lon": -3.1534824
+    },
+    {
+      "type": "node",
+      "ref": 12860940565,
+      "role": "from",
+      "lat": 40.2207785,
+      "lon": -3.1550627
+    }
+  ],
+  "tags": {
+    "description": "Control de stop",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 18955468,
+  "bounds": {
+    "minlat": 39.5316940,
+    "minlon": -1.9023954,
+    "maxlat": 39.5319425,
+    "maxlon": -1.9009161
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12736232082,
+      "role": "device",
+      "lat": 39.5318042,
+      "lon": -1.9010205
+    },
+    {
+      "type": "node",
+      "ref": 260815531,
+      "role": "from",
+      "lat": 39.5316940,
+      "lon": -1.9023954
+    },
+    {
+      "type": "node",
+      "ref": 260815683,
+      "role": "to",
+      "lat": 39.5319425,
+      "lon": -1.9009161
+    }
+  ],
+  "tags": {
+    "description": "Control de stop",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19314263,
+  "bounds": {
+    "minlat": 41.6194534,
+    "minlon": 0.6190625,
+    "maxlat": 41.6194733,
+    "maxlon": 0.6190726
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12261113502,
+      "role": "device",
+      "lat": 41.6194534,
+      "lon": 0.6190726
+    },
+    {
+      "type": "node",
+      "ref": 2924757430,
+      "role": "from",
+      "lat": 41.6194733,
+      "lon": 0.6190625
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19314264,
+  "bounds": {
+    "minlat": 41.6192055,
+    "minlon": 0.6195820,
+    "maxlat": 41.6192336,
+    "maxlon": 0.6196576
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12261113503,
+      "role": "device",
+      "lat": 41.6192055,
+      "lon": 0.6196576
+    },
+    {
+      "type": "node",
+      "ref": 9184283920,
+      "role": "from",
+      "lat": 41.6192336,
+      "lon": 0.6195820
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19314265,
+  "bounds": {
+    "minlat": 41.6188832,
+    "minlon": 0.6194240,
+    "maxlat": 41.6189492,
+    "maxlon": 0.6195064
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12261113501,
+      "role": "device",
+      "lat": 41.6188832,
+      "lon": 0.6195064
+    },
+    {
+      "type": "node",
+      "ref": 5629519103,
+      "role": "from",
+      "lat": 41.6189492,
+      "lon": 0.6194240
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19314270,
+  "bounds": {
+    "minlat": 41.6202765,
+    "minlon": 0.6223171,
+    "maxlat": 41.6203600,
+    "maxlon": 0.6225171
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12971048074,
+      "role": "device",
+      "lat": 41.6202765,
+      "lon": 0.6223171
+    },
+    {
+      "type": "node",
+      "ref": 3448390576,
+      "role": "from",
+      "lat": 41.6203600,
+      "lon": 0.6225171
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19314271,
+  "bounds": {
+    "minlat": 41.6206458,
+    "minlon": 0.6229542,
+    "maxlat": 41.6206509,
+    "maxlon": 0.6230872
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12971086242,
+      "role": "device",
+      "lat": 41.6206509,
+      "lon": 0.6230872
+    },
+    {
+      "type": "node",
+      "ref": 9446081201,
+      "role": "from",
+      "lat": 41.6206458,
+      "lon": 0.6229542
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19314314,
+  "bounds": {
+    "minlat": 41.6107073,
+    "minlon": 0.6219480,
+    "maxlat": 41.6107418,
+    "maxlon": 0.6220048
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12261112598,
+      "role": "device",
+      "lat": 41.6107115,
+      "lon": 0.6219979
+    },
+    {
+      "type": "node",
+      "ref": 9245317960,
+      "role": "from",
+      "lat": 41.6107073,
+      "lon": 0.6220048
+    },
+    {
+      "type": "node",
+      "ref": 439383175,
+      "role": "to",
+      "lat": 41.6107418,
+      "lon": 0.6219480
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19314315,
+  "bounds": {
+    "minlat": 41.6107418,
+    "minlon": 0.6218214,
+    "maxlat": 41.6108152,
+    "maxlon": 0.6219480
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12261112599,
+      "role": "device",
+      "lat": 41.6108084,
+      "lon": 0.6218317
+    },
+    {
+      "type": "node",
+      "ref": 9245317961,
+      "role": "from",
+      "lat": 41.6108152,
+      "lon": 0.6218214
+    },
+    {
+      "type": "node",
+      "ref": 439383175,
+      "role": "to",
+      "lat": 41.6107418,
+      "lon": 0.6219480
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19431064,
+  "bounds": {
+    "minlat": 40.4602456,
+    "minlon": -3.5936665,
+    "maxlat": 40.4603559,
+    "maxlon": -3.5934106
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006851,
+      "role": "from",
+      "lat": 40.4602456,
+      "lon": -3.5936665
+    },
+    {
+      "type": "node",
+      "ref": 3462578259,
+      "role": "device",
+      "lat": 40.4603559,
+      "lon": -3.5934106
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19652357,
+  "bounds": {
+    "minlat": 41.7647000,
+    "minlon": -2.5250063,
+    "maxlat": 41.7651397,
+    "maxlon": -2.5239269
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13174532499,
+      "role": "from",
+      "lat": 41.7647000,
+      "lon": -2.5250063
+    },
+    {
+      "type": "node",
+      "ref": 7875663171,
+      "role": "to",
+      "lat": 41.7651397,
+      "lon": -2.5239269
+    },
+    {
+      "type": "node",
+      "ref": 3222073129,
+      "role": "device",
+      "lat": 41.7650165,
+      "lon": -2.5242288
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19652358,
+  "bounds": {
+    "minlat": 41.7660435,
+    "minlon": -2.5219261,
+    "maxlat": 41.7666038,
+    "maxlon": -2.5207176
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13174532500,
+      "role": "from",
+      "lat": 41.7666038,
+      "lon": -2.5207176
+    },
+    {
+      "type": "node",
+      "ref": 7875663172,
+      "role": "to",
+      "lat": 41.7660435,
+      "lon": -2.5219261
+    },
+    {
+      "type": "node",
+      "ref": 3222073130,
+      "role": "device",
+      "lat": 41.7661253,
+      "lon": -2.5217473
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19652380,
+  "bounds": {
+    "minlat": 41.7662198,
+    "minlon": -2.4631424,
+    "maxlat": 41.7663221,
+    "maxlon": -2.4622519
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 6407794866,
+      "role": "from",
+      "lat": 41.7662198,
+      "lon": -2.4631424
+    },
+    {
+      "type": "node",
+      "ref": 13174562210,
+      "role": "to",
+      "lat": 41.7663221,
+      "lon": -2.4622519
+    },
+    {
+      "type": "node",
+      "ref": 992006130,
+      "role": "device",
+      "lat": 41.7662300,
+      "lon": -2.4625000
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19660017,
+  "bounds": {
+    "minlat": 40.4004075,
+    "minlon": -3.6364710,
+    "maxlat": 40.4006865,
+    "maxlon": -3.6362894
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13180224100,
+      "role": "from",
+      "lat": 40.4004075,
+      "lon": -3.6364710
+    },
+    {
+      "type": "node",
+      "ref": 8291499494,
+      "role": "to",
+      "lat": 40.4006865,
+      "lon": -3.6362894
+    },
+    {
+      "type": "node",
+      "ref": 2378266608,
+      "role": "device",
+      "lat": 40.4006048,
+      "lon": -3.6363129
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19663286,
+  "bounds": {
+    "minlat": 43.3545568,
+    "minlon": -5.8435277,
+    "maxlat": 43.3545573,
+    "maxlon": -5.8425864
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 4630854197,
+      "role": "device",
+      "lat": 43.3545573,
+      "lon": -5.8435277
+    },
+    {
+      "type": "node",
+      "ref": 986465971,
+      "role": "from",
+      "lat": 43.3545568,
+      "lon": -5.8425864
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19670346,
+  "bounds": {
+    "minlat": 36.7287873,
+    "minlon": -4.4451253,
+    "maxlat": 36.7291981,
+    "maxlon": -4.4444430
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 418485865,
+      "role": "from",
+      "lat": 36.7287873,
+      "lon": -4.4451253
+    },
+    {
+      "type": "node",
+      "ref": 10719682130,
+      "role": "to",
+      "lat": 36.7291981,
+      "lon": -4.4444430
+    },
+    {
+      "type": "node",
+      "ref": 14130746912,
+      "role": "device",
+      "lat": 36.7291173,
+      "lon": -4.4444649
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19670347,
+  "bounds": {
+    "minlat": 36.7364738,
+    "minlon": -4.4328220,
+    "maxlat": 36.7364897,
+    "maxlon": -4.4327705
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2154635342,
+      "role": "device",
+      "lat": 36.7364738,
+      "lon": -4.4328220
+    },
+    {
+      "type": "node",
+      "ref": 331524886,
+      "role": "from",
+      "lat": 36.7364897,
+      "lon": -4.4327705
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19670352,
+  "bounds": {
+    "minlat": 36.7374192,
+    "minlon": -4.4280335,
+    "maxlat": 36.7374690,
+    "maxlon": -4.4275346
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13089109589,
+      "role": "device",
+      "lat": 36.7374690,
+      "lon": -4.4275346
+    },
+    {
+      "type": "node",
+      "ref": 248738371,
+      "role": "from",
+      "lat": 36.7374192,
+      "lon": -4.4280335
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19670358,
+  "bounds": {
+    "minlat": 36.7163622,
+    "minlon": -4.4756838,
+    "maxlat": 36.7164325,
+    "maxlon": -4.4756132
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13188562774,
+      "role": "device",
+      "lat": 36.7164325,
+      "lon": -4.4756838
+    },
+    {
+      "type": "node",
+      "ref": 2094195165,
+      "role": "from",
+      "lat": 36.7163622,
+      "lon": -4.4756132
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19670359,
+  "bounds": {
+    "minlat": 36.7166378,
+    "minlon": -4.4761198,
+    "maxlat": 36.7169391,
+    "maxlon": -4.4759209
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 418338544,
+      "role": "from",
+      "lat": 36.7169391,
+      "lon": -4.4761198
+    },
+    {
+      "type": "node",
+      "ref": 418336289,
+      "role": "device",
+      "lat": 36.7166378,
+      "lon": -4.4759209
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19670361,
+  "bounds": {
+    "minlat": 36.7360745,
+    "minlon": -4.4337446,
+    "maxlat": 36.7360941,
+    "maxlon": -4.4336901
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2154635325,
+      "role": "device",
+      "lat": 36.7360941,
+      "lon": -4.4336901
+    },
+    {
+      "type": "node",
+      "ref": 4827922365,
+      "role": "from",
+      "lat": 36.7360745,
+      "lon": -4.4337446
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19679984,
+  "bounds": {
+    "minlat": 39.4683383,
+    "minlon": -0.3992606,
+    "maxlat": 39.4687553,
+    "maxlon": -0.3969499
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 1567974733,
+      "role": "from",
+      "lat": 39.4683383,
+      "lon": -0.3969499
+    },
+    {
+      "type": "node",
+      "ref": 6868146189,
+      "role": "to",
+      "lat": 39.4687553,
+      "lon": -0.3992606
+    },
+    {
+      "type": "node",
+      "ref": 992003879,
+      "role": "device",
+      "lat": 39.4687060,
+      "lon": -0.3989945
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19681727,
+  "bounds": {
+    "minlat": 43.3639603,
+    "minlon": -4.0880957,
+    "maxlat": 43.3645713,
+    "maxlon": -4.0877948
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13196123133,
+      "role": "from",
+      "lat": 43.3645713,
+      "lon": -4.0877948
+    },
+    {
+      "type": "node",
+      "ref": 13196123132,
+      "role": "device",
+      "lat": 43.3641219,
+      "lon": -4.0880957
+    },
+    {
+      "type": "node",
+      "ref": 13196123131,
+      "role": "to",
+      "lat": 43.3639603,
+      "lon": -4.0880675
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19682005,
+  "bounds": {
+    "minlat": 43.3066563,
+    "minlon": -3.8538232,
+    "maxlat": 43.3077008,
+    "maxlon": -3.8537478
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10246600419,
+      "role": "force",
+      "lat": 43.3076399,
+      "lon": -3.8537522
+    },
+    {
+      "type": "node",
+      "ref": 4349063327,
+      "role": "device",
+      "lat": 43.3067747,
+      "lon": -3.8538149
+    },
+    {
+      "type": "node",
+      "ref": 13196318663,
+      "role": "to",
+      "lat": 43.3077008,
+      "lon": -3.8537478
+    },
+    {
+      "type": "node",
+      "ref": 10246600377,
+      "role": "from",
+      "lat": 43.3066563,
+      "lon": -3.8538232
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19682472,
+  "bounds": {
+    "minlat": 41.7986981,
+    "minlon": 1.9102286,
+    "maxlat": 41.7990912,
+    "maxlon": 1.9118253
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13196680818,
+      "role": "from",
+      "lat": 41.7986981,
+      "lon": 1.9118253
+    },
+    {
+      "type": "node",
+      "ref": 13196680817,
+      "role": "to",
+      "lat": 41.7990660,
+      "lon": 1.9102286
+    },
+    {
+      "type": "node",
+      "ref": 992000762,
+      "role": "device",
+      "lat": 41.7990912,
+      "lon": 1.9103373
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19795542,
+  "bounds": {
+    "minlat": 36.8688513,
+    "minlon": -5.0505764,
+    "maxlat": 36.8701150,
+    "maxlon": -5.0503893
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13282612452,
+      "role": "device",
+      "lat": 36.8701150,
+      "lon": -5.0503893
+    },
+    {
+      "type": "node",
+      "ref": 13282612451,
+      "role": "from",
+      "lat": 36.8688513,
+      "lon": -5.0505764
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19801864,
+  "bounds": {
+    "minlat": 41.5236564,
+    "minlon": 2.2300753,
+    "maxlat": 41.5236564,
+    "maxlon": 2.2300753
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13286969795,
+      "role": "from",
+      "lat": 41.5236564,
+      "lon": 2.2300753
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19868350,
+  "bounds": {
+    "minlat": 40.6925524,
+    "minlon": -3.5106778,
+    "maxlat": 40.6935509,
+    "maxlon": -3.5106681
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 9737756295,
+      "role": "from",
+      "lat": 40.6925524,
+      "lon": -3.5106778
+    },
+    {
+      "type": "node",
+      "ref": 13322362660,
+      "role": "device",
+      "lat": 40.6935509,
+      "lon": -3.5106681
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19868351,
+  "bounds": {
+    "minlat": 40.6961811,
+    "minlon": -3.5100194,
+    "maxlat": 40.6967193,
+    "maxlon": -3.5099032
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 8931131792,
+      "role": "from",
+      "lat": 40.6967193,
+      "lon": -3.5099032
+    },
+    {
+      "type": "node",
+      "ref": 13322362661,
+      "role": "device",
+      "lat": 40.6961811,
+      "lon": -3.5100194
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19868392,
+  "bounds": {
+    "minlat": 40.7296428,
+    "minlon": -3.8621442,
+    "maxlat": 40.7297192,
+    "maxlon": -3.8615698
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 7821371292,
+      "role": "device",
+      "lat": 40.7296428,
+      "lon": -3.8621442
+    },
+    {
+      "type": "node",
+      "ref": 253103209,
+      "role": "from",
+      "lat": 40.7297192,
+      "lon": -3.8615698
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19895687,
+  "bounds": {
+    "minlat": 39.5018375,
+    "minlon": -0.4097343,
+    "maxlat": 39.5021143,
+    "maxlon": -0.4093537
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13339160382,
+      "role": "to",
+      "lat": 39.5021143,
+      "lon": -0.4093537
+    },
+    {
+      "type": "node",
+      "ref": 1575963274,
+      "role": "from",
+      "lat": 39.5018375,
+      "lon": -0.4097343
+    },
+    {
+      "type": "node",
+      "ref": 13339261021,
+      "role": "device",
+      "lat": 39.5019713,
+      "lon": -0.4095764
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19964592,
+  "bounds": {
+    "minlat": 39.5386954,
+    "minlon": -0.3697367,
+    "maxlat": 39.5392380,
+    "maxlon": -0.3678691
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13378651263,
+      "role": "via",
+      "lat": 39.5387110,
+      "lon": -0.3696954
+    },
+    {
+      "type": "way",
+      "ref": 892484737,
+      "role": "from",
+      "geometry": [
+         { "lat": 39.5387110, "lon": -0.3696954 },
+         { "lat": 39.5387078, "lon": -0.3696447 },
+         { "lat": 39.5387012, "lon": -0.3695072 },
+         { "lat": 39.5386954, "lon": -0.3693858 },
+         { "lat": 39.5386956, "lon": -0.3693004 },
+         { "lat": 39.5387388, "lon": -0.3689496 },
+         { "lat": 39.5387583, "lon": -0.3688415 },
+         { "lat": 39.5387635, "lon": -0.3688199 },
+         { "lat": 39.5388115, "lon": -0.3686180 },
+         { "lat": 39.5388672, "lon": -0.3683811 },
+         { "lat": 39.5388983, "lon": -0.3683153 },
+         { "lat": 39.5389375, "lon": -0.3682584 },
+         { "lat": 39.5390970, "lon": -0.3680418 },
+         { "lat": 39.5392380, "lon": -0.3678691 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1458793552,
+      "role": "to",
+      "geometry": [
+         { "lat": 39.5387136, "lon": -0.3697367 },
+         { "lat": 39.5387110, "lon": -0.3696954 }
+      ]
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 19964593,
+  "bounds": {
+    "minlat": 39.5384673,
+    "minlon": -0.3720079,
+    "maxlat": 39.5387138,
+    "maxlon": -0.3697367
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 8295019311,
+      "role": "via",
+      "lat": 39.5387135,
+      "lon": -0.3698027
+    },
+    {
+      "type": "way",
+      "ref": 23331062,
+      "role": "from",
+      "geometry": [
+         { "lat": 39.5384673, "lon": -0.3720079 },
+         { "lat": 39.5384761, "lon": -0.3719082 },
+         { "lat": 39.5384827, "lon": -0.3718585 },
+         { "lat": 39.5385051, "lon": -0.3717278 },
+         { "lat": 39.5385655, "lon": -0.3713811 },
+         { "lat": 39.5386680, "lon": -0.3708372 },
+         { "lat": 39.5386850, "lon": -0.3706988 },
+         { "lat": 39.5386900, "lon": -0.3706705 },
+         { "lat": 39.5386982, "lon": -0.3705891 },
+         { "lat": 39.5386985, "lon": -0.3705220 },
+         { "lat": 39.5386994, "lon": -0.3704838 },
+         { "lat": 39.5387138, "lon": -0.3698504 },
+         { "lat": 39.5387136, "lon": -0.3698296 },
+         { "lat": 39.5387135, "lon": -0.3698027 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1458793553,
+      "role": "to",
+      "geometry": [
+         { "lat": 39.5387135, "lon": -0.3698027 },
+         { "lat": 39.5387136, "lon": -0.3697367 }
+      ]
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20122510,
+  "bounds": {
+    "minlat": 40.4427454,
+    "minlon": -3.6835834,
+    "maxlat": 40.4432224,
+    "maxlon": -3.6830822
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10286446602,
+      "role": "device",
+      "lat": 40.4427454,
+      "lon": -3.6830822
+    },
+    {
+      "type": "node",
+      "ref": 142260103,
+      "role": "from",
+      "lat": 40.4432224,
+      "lon": -3.6835834
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20122511,
+  "bounds": {
+    "minlat": 40.4407623,
+    "minlon": -3.6817591,
+    "maxlat": 40.4415124,
+    "maxlon": -3.6809733
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10286344508,
+      "role": "device",
+      "lat": 40.4407623,
+      "lon": -3.6809733
+    },
+    {
+      "type": "node",
+      "ref": 10286446530,
+      "role": "from",
+      "lat": 40.4415124,
+      "lon": -3.6817591
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20122534,
+  "bounds": {
+    "minlat": 40.4391678,
+    "minlon": -3.6731858,
+    "maxlat": 40.4393083,
+    "maxlon": -3.6723990
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 1915440304,
+      "role": "from",
+      "lat": 40.4393083,
+      "lon": -3.6723990
+    },
+    {
+      "type": "node",
+      "ref": 13473143142,
+      "role": "device",
+      "lat": 40.4391678,
+      "lon": -3.6731858
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20125868,
+  "bounds": {
+    "minlat": 40.4388044,
+    "minlon": -3.7097011,
+    "maxlat": 40.4388569,
+    "maxlon": -3.7084141
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12354098971,
+      "role": "device",
+      "lat": 40.4388044,
+      "lon": -3.7084141
+    },
+    {
+      "type": "node",
+      "ref": 3096525900,
+      "role": "from",
+      "lat": 40.4388569,
+      "lon": -3.7097011
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20149161,
+  "bounds": {
+    "minlat": 40.3845805,
+    "minlon": -3.7187284,
+    "maxlat": 40.3848019,
+    "maxlon": -3.7182243
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 8487291610,
+      "role": "from",
+      "lat": 40.3845805,
+      "lon": -3.7187284
+    },
+    {
+      "type": "node",
+      "ref": 3159591128,
+      "role": "device",
+      "lat": 40.3848019,
+      "lon": -3.7182243
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20149162,
+  "bounds": {
+    "minlat": 40.3685334,
+    "minlon": -3.7658948,
+    "maxlat": 40.3696484,
+    "maxlon": -3.7652418
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 11817371509,
+      "role": "from",
+      "lat": 40.3685334,
+      "lon": -3.7652418
+    },
+    {
+      "type": "node",
+      "ref": 13509458138,
+      "role": "device",
+      "lat": 40.3696484,
+      "lon": -3.7658948
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20149307,
+  "bounds": {
+    "minlat": 40.3968778,
+    "minlon": -3.7174527,
+    "maxlat": 40.3970866,
+    "maxlon": -3.7170742
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13509671912,
+      "role": "device",
+      "lat": 40.3970866,
+      "lon": -3.7170742
+    },
+    {
+      "type": "node",
+      "ref": 369077030,
+      "role": "from",
+      "lat": 40.3968778,
+      "lon": -3.7174527
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20178505,
+  "bounds": {
+    "minlat": 37.4169149,
+    "minlon": -5.9687850,
+    "maxlat": 37.4169149,
+    "maxlon": -5.9687850
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13527379697,
+      "role": "from",
+      "lat": 37.4169149,
+      "lon": -5.9687850
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20211849,
+  "bounds": {
+    "minlat": 42.8891538,
+    "minlon": -8.5360261,
+    "maxlat": 42.8893634,
+    "maxlon": -8.5358157
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 4862506508,
+      "role": "device",
+      "lat": 42.8891538,
+      "lon": -8.5359876
+    },
+    {
+      "type": "node",
+      "ref": 1183392752,
+      "role": "device",
+      "lat": 42.8891775,
+      "lon": -8.5360261
+    },
+    {
+      "type": "node",
+      "ref": 9436661887,
+      "role": "from",
+      "lat": 42.8893634,
+      "lon": -8.5358157
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20241897,
+  "bounds": {
+    "minlat": 40.4638268,
+    "minlon": -3.4562243,
+    "maxlat": 40.4644487,
+    "maxlon": -3.4559440
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13583007206,
+      "role": "from",
+      "lat": 40.4644487,
+      "lon": -3.4559440
+    },
+    {
+      "type": "node",
+      "ref": 13583007205,
+      "role": "device",
+      "lat": 40.4638268,
+      "lon": -3.4562243
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20251531,
+  "bounds": {
+    "minlat": 40.6438070,
+    "minlon": -3.1785763,
+    "maxlat": 40.6438469,
+    "maxlon": -3.1782908
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 4136708592,
+      "role": "from",
+      "lat": 40.6438469,
+      "lon": -3.1782908
+    },
+    {
+      "type": "node",
+      "ref": 13591205971,
+      "role": "device",
+      "lat": 40.6438070,
+      "lon": -3.1785763
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20251532,
+  "bounds": {
+    "minlat": 40.6286449,
+    "minlon": -3.1962749,
+    "maxlat": 40.6297045,
+    "maxlon": -3.1955241
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 308989508,
+      "role": "from",
+      "lat": 40.6286449,
+      "lon": -3.1962749
+    },
+    {
+      "type": "node",
+      "ref": 13591205980,
+      "role": "device",
+      "lat": 40.6297045,
+      "lon": -3.1955241
+    },
+    {
+      "type": "node",
+      "ref": 13762484383,
+      "role": "from",
+      "lat": 40.6295212,
+      "lon": -3.1956540
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20295611,
+  "bounds": {
+    "minlat": 40.6748562,
+    "minlon": -4.0931003,
+    "maxlat": 40.6750721,
+    "maxlon": -4.0923512
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 5924874786,
+      "role": "device",
+      "lat": 40.6748562,
+      "lon": -4.0923512
+    },
+    {
+      "type": "node",
+      "ref": 2085091092,
+      "role": "from",
+      "lat": 40.6750721,
+      "lon": -4.0931003
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20295612,
+  "bounds": {
+    "minlat": 40.6746944,
+    "minlon": -4.0920119,
+    "maxlat": 40.6748123,
+    "maxlon": -4.0915873
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2085091079,
+      "role": "from",
+      "lat": 40.6746944,
+      "lon": -4.0915873
+    },
+    {
+      "type": "node",
+      "ref": 5924874785,
+      "role": "device",
+      "lat": 40.6748123,
+      "lon": -4.0919942
+    },
+    {
+      "type": "node",
+      "ref": 5924874789,
+      "role": "device",
+      "lat": 40.6747889,
+      "lon": -4.0920119
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20295613,
+  "bounds": {
+    "minlat": 40.6734045,
+    "minlon": -4.0908848,
+    "maxlat": 40.6737788,
+    "maxlon": -4.0906958
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 5924874825,
+      "role": "device",
+      "lat": 40.6734045,
+      "lon": -4.0906958
+    },
+    {
+      "type": "node",
+      "ref": 21678943,
+      "role": "from",
+      "lat": 40.6737788,
+      "lon": -4.0908848
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20295614,
+  "bounds": {
+    "minlat": 40.6718594,
+    "minlon": -4.0888727,
+    "maxlat": 40.6721011,
+    "maxlon": -4.0884863
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 5924874849,
+      "role": "device",
+      "lat": 40.6721011,
+      "lon": -4.0888727
+    },
+    {
+      "type": "node",
+      "ref": 2084559456,
+      "role": "from",
+      "lat": 40.6718594,
+      "lon": -4.0884863
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20306595,
+  "bounds": {
+    "minlat": 40.4998864,
+    "minlon": -4.0567068,
+    "maxlat": 40.5003018,
+    "maxlon": -4.0566951
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2272027318,
+      "role": "from",
+      "lat": 40.5003018,
+      "lon": -4.0567068
+    },
+    {
+      "type": "node",
+      "ref": 11692022938,
+      "role": "device",
+      "lat": 40.4998864,
+      "lon": -4.0566951
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20365405,
+  "bounds": {
+    "minlat": 37.4218754,
+    "minlon": -5.9472660,
+    "maxlat": 37.4224820,
+    "maxlon": -5.9469697
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10769219154,
+      "role": "to",
+      "lat": 37.4224820,
+      "lon": -5.9472660
+    },
+    {
+      "type": "node",
+      "ref": 992004104,
+      "role": "device",
+      "lat": 37.4222585,
+      "lon": -5.9470831
+    },
+    {
+      "type": "node",
+      "ref": 10773334310,
+      "role": "from",
+      "lat": 37.4218754,
+      "lon": -5.9469697
+    }
+  ],
+  "tags": {
+    "description": "Foto sanción pasar semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20365480,
+  "bounds": {
+    "minlat": 37.4227089,
+    "minlon": -5.9477515,
+    "maxlat": 37.4232551,
+    "maxlon": -5.9474698
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 248799603,
+      "role": "to",
+      "lat": 37.4227089,
+      "lon": -5.9474698
+    },
+    {
+      "type": "node",
+      "ref": 992007128,
+      "role": "device",
+      "lat": 37.4228564,
+      "lon": -5.9475909
+    },
+    {
+      "type": "node",
+      "ref": 248799602,
+      "role": "from",
+      "lat": 37.4232551,
+      "lon": -5.9477515
+    }
+  ],
+  "tags": {
+    "description": "Semáforo controlado por cámara. Foto sanción pasar semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20365507,
+  "bounds": {
+    "minlat": 37.4048556,
+    "minlon": -5.9354338,
+    "maxlat": 37.4049612,
+    "maxlon": -5.9350454
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 1149335574,
+      "role": "to",
+      "lat": 37.4048556,
+      "lon": -5.9354338
+    },
+    {
+      "type": "node",
+      "ref": 992005963,
+      "role": "device",
+      "lat": 37.4048685,
+      "lon": -5.9351870
+    },
+    {
+      "type": "node",
+      "ref": 1141015387,
+      "role": "from",
+      "lat": 37.4049612,
+      "lon": -5.9350454
+    }
+  ],
+  "tags": {
+    "description": "Semáforo controlado por cámara. Foto sanción pasar semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20365532,
+  "bounds": {
+    "minlat": 37.4044155,
+    "minlon": -5.9365000,
+    "maxlat": 37.4045778,
+    "maxlon": -5.9359034
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 3244817146,
+      "role": "to",
+      "lat": 37.4045778,
+      "lon": -5.9359034
+    },
+    {
+      "type": "node",
+      "ref": 992002433,
+      "role": "device",
+      "lat": 37.4045706,
+      "lon": -5.9361557
+    },
+    {
+      "type": "node",
+      "ref": 3999705655,
+      "role": "from",
+      "lat": 37.4044155,
+      "lon": -5.9365000
+    }
+  ],
+  "tags": {
+    "description": "Semáforo controlado por cámara. Foto sanción pasar semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20365566,
+  "bounds": {
+    "minlat": 37.4042574,
+    "minlon": -6.0104053,
+    "maxlat": 37.4045269,
+    "maxlon": -6.0103123
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13671494171,
+      "role": "to",
+      "lat": 37.4042574,
+      "lon": -6.0103883
+    },
+    {
+      "type": "node",
+      "ref": 992005303,
+      "role": "device",
+      "lat": 37.4044166,
+      "lon": -6.0104053
+    },
+    {
+      "type": "node",
+      "ref": 306105392,
+      "role": "from",
+      "lat": 37.4045269,
+      "lon": -6.0103123
+    }
+  ],
+  "tags": {
+    "description": "Semáforo controlado por cámara. Foto sanción pasar semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20365579,
+  "bounds": {
+    "minlat": 37.3934588,
+    "minlon": -5.9706520,
+    "maxlat": 37.3936017,
+    "maxlon": -5.9705155
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 1279784118,
+      "role": "to",
+      "lat": 37.3934588,
+      "lon": -5.9706520
+    },
+    {
+      "type": "node",
+      "ref": 992004512,
+      "role": "device",
+      "lat": 37.3936017,
+      "lon": -5.9705426
+    },
+    {
+      "type": "node",
+      "ref": 13675630280,
+      "role": "from",
+      "lat": 37.3935691,
+      "lon": -5.9705155
+    }
+  ],
+  "tags": {
+    "description": "Semáforo controlado por cámara. Foto sanción pasar semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20365711,
+  "bounds": {
+    "minlat": 38.2108678,
+    "minlon": -1.7280944,
+    "maxlat": 38.2113888,
+    "maxlon": -1.7275834
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12993898231,
+      "role": "to",
+      "lat": 38.2108678,
+      "lon": -1.7280944
+    },
+    {
+      "type": "node",
+      "ref": 12993898230,
+      "role": "device",
+      "lat": 38.2113888,
+      "lon": -1.7276915
+    },
+    {
+      "type": "node",
+      "ref": 2431802278,
+      "role": "from",
+      "lat": 38.2113747,
+      "lon": -1.7275834
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20367107,
+  "bounds": {
+    "minlat": 39.4748629,
+    "minlon": -0.3525875,
+    "maxlat": 39.4754094,
+    "maxlon": -0.3523406
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378266529,
+      "role": "device",
+      "lat": 39.4748629,
+      "lon": -0.3525875
+    },
+    {
+      "type": "node",
+      "ref": 6857422041,
+      "role": "to",
+      "lat": 39.4754094,
+      "lon": -0.3523406
+    },
+    {
+      "type": "node",
+      "ref": 69578374,
+      "role": "from",
+      "lat": 39.4751175,
+      "lon": -0.3524810
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20370767,
+  "bounds": {
+    "minlat": 39.9035329,
+    "minlon": -3.6206427,
+    "maxlat": 39.9038072,
+    "maxlon": -3.6205546
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12993247575,
+      "role": "device",
+      "lat": 39.9035329,
+      "lon": -3.6205546
+    },
+    {
+      "type": "node",
+      "ref": 12993247572,
+      "role": "to",
+      "lat": 39.9035978,
+      "lon": -3.6206427
+    },
+    {
+      "type": "node",
+      "ref": 2150101468,
+      "role": "from",
+      "lat": 39.9038072,
+      "lon": -3.6205735
+    }
+  ],
+  "tags": {
+    "description": "Control de STOP.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20370785,
+  "bounds": {
+    "minlat": 39.9033683,
+    "minlon": -3.6210067,
+    "maxlat": 39.9034764,
+    "maxlon": -3.6208150
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12993247583,
+      "role": "device",
+      "lat": 39.9033897,
+      "lon": -3.6210067
+    },
+    {
+      "type": "node",
+      "ref": 12993247589,
+      "role": "from",
+      "lat": 39.9033683,
+      "lon": -3.6209293
+    },
+    {
+      "type": "node",
+      "ref": 12993247584,
+      "role": "to",
+      "lat": 39.9034764,
+      "lon": -3.6208150
+    }
+  ],
+  "tags": {
+    "description": "Radar control STOP.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20373264,
+  "bounds": {
+    "minlat": 38.9866606,
+    "minlon": -3.9206947,
+    "maxlat": 38.9869706,
+    "maxlon": -3.9205127
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 11096604110,
+      "role": "device",
+      "lat": 38.9867837,
+      "lon": -3.9205850
+    },
+    {
+      "type": "node",
+      "ref": 3569880964,
+      "role": "to",
+      "lat": 38.9866606,
+      "lon": -3.9205127
+    },
+    {
+      "type": "node",
+      "ref": 1778412400,
+      "role": "from",
+      "lat": 38.9869706,
+      "lon": -3.9206947
+    }
+  ],
+  "tags": {
+    "description": "Cámara control semáforo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20373274,
+  "bounds": {
+    "minlat": 38.9958855,
+    "minlon": -3.9290032,
+    "maxlat": 38.9959016,
+    "maxlon": -3.9285608
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13677958660,
+      "role": "device",
+      "lat": 38.9958855,
+      "lon": -3.9288052
+    },
+    {
+      "type": "node",
+      "ref": 162036459,
+      "role": "from",
+      "lat": 38.9958898,
+      "lon": -3.9290032
+    },
+    {
+      "type": "node",
+      "ref": 12504659064,
+      "role": "to",
+      "lat": 38.9959016,
+      "lon": -3.9285608
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20373277,
+  "bounds": {
+    "minlat": 38.9810874,
+    "minlon": -3.9257792,
+    "maxlat": 38.9813064,
+    "maxlon": -3.9255122
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13677956250,
+      "role": "device",
+      "lat": 38.9811676,
+      "lon": -3.9256386
+    },
+    {
+      "type": "node",
+      "ref": 13677956251,
+      "role": "from",
+      "lat": 38.9810874,
+      "lon": -3.9257792
+    },
+    {
+      "type": "node",
+      "ref": 6338838523,
+      "role": "to",
+      "lat": 38.9813064,
+      "lon": -3.9255122
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20373283,
+  "bounds": {
+    "minlat": 38.9813528,
+    "minlon": -3.9325613,
+    "maxlat": 38.9815386,
+    "maxlon": -3.9322192
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13677722442,
+      "role": "device",
+      "lat": 38.9814431,
+      "lon": -3.9323854
+    },
+    {
+      "type": "node",
+      "ref": 522198134,
+      "role": "from",
+      "lat": 38.9813528,
+      "lon": -3.9322192
+    },
+    {
+      "type": "node",
+      "ref": 5320118345,
+      "role": "to",
+      "lat": 38.9815386,
+      "lon": -3.9325613
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20379133,
+  "bounds": {
+    "minlat": 42.8115897,
+    "minlon": -1.6016334,
+    "maxlat": 42.8117715,
+    "maxlon": -1.6010173
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 12668200485,
+      "role": "to",
+      "lat": 42.8117307,
+      "lon": -1.6016334
+    },
+    {
+      "type": "node",
+      "ref": 12668200487,
+      "role": "device",
+      "lat": 42.8117715,
+      "lon": -1.6014258
+    },
+    {
+      "type": "node",
+      "ref": 265289543,
+      "role": "from",
+      "lat": 42.8115897,
+      "lon": -1.6010173
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20390446,
+  "bounds": {
+    "minlat": 40.3415249,
+    "minlon": -3.6929062,
+    "maxlat": 40.3420115,
+    "maxlon": -3.6928612
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992005052,
+      "role": "device",
+      "lat": 40.3417846,
+      "lon": -3.6928612
+    },
+    {
+      "type": "node",
+      "ref": 26282310,
+      "role": "to",
+      "lat": 40.3415249,
+      "lon": -3.6928812
+    },
+    {
+      "type": "node",
+      "ref": 26282306,
+      "role": "from",
+      "lat": 40.3420115,
+      "lon": -3.6929062
+    }
+  ],
+  "tags": {
+    "description": "Control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20391937,
+  "bounds": {
+    "minlat": 41.6298049,
+    "minlon": 2.1659982,
+    "maxlat": 41.6301123,
+    "maxlon": 2.1666304
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 8376349411,
+      "role": "device",
+      "lat": 41.6298846,
+      "lon": 2.1660855
+    },
+    {
+      "type": "node",
+      "ref": 8463947529,
+      "role": "to",
+      "lat": 41.6298049,
+      "lon": 2.1659982
+    },
+    {
+      "type": "node",
+      "ref": 566407772,
+      "role": "from",
+      "lat": 41.6301123,
+      "lon": 2.1666304
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20391945,
+  "bounds": {
+    "minlat": 41.6294644,
+    "minlon": 2.1652797,
+    "maxlat": 41.6297186,
+    "maxlon": 2.1658208
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 8376349410,
+      "role": "device",
+      "lat": 41.6295949,
+      "lon": 2.1656502
+    },
+    {
+      "type": "node",
+      "ref": 6587690407,
+      "role": "to",
+      "lat": 41.6297186,
+      "lon": 2.1658208
+    },
+    {
+      "type": "node",
+      "ref": 566407768,
+      "role": "from",
+      "lat": 41.6294644,
+      "lon": 2.1652797
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20391949,
+  "bounds": {
+    "minlat": 41.6293248,
+    "minlon": 2.1659717,
+    "maxlat": 41.6296799,
+    "maxlon": 2.1662834
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 8868724574,
+      "role": "device",
+      "lat": 41.6293995,
+      "lon": 2.1661588
+    },
+    {
+      "type": "node",
+      "ref": 6587690409,
+      "role": "to",
+      "lat": 41.6296799,
+      "lon": 2.1659717
+    },
+    {
+      "type": "node",
+      "ref": 304193319,
+      "role": "to",
+      "lat": 41.6293248,
+      "lon": 2.1662834
+    }
+  ],
+  "tags": {
+    "description": "Control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20392359,
+  "bounds": {
+    "minlat": 41.5342159,
+    "minlon": 2.2101384,
+    "maxlat": 41.5343460,
+    "maxlon": 2.2105770
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378266833,
+      "role": "device",
+      "lat": 41.5343460,
+      "lon": 2.2102961
+    },
+    {
+      "type": "node",
+      "ref": 318595595,
+      "role": "to",
+      "lat": 41.5342159,
+      "lon": 2.2105770
+    },
+    {
+      "type": "node",
+      "ref": 4575694044,
+      "role": "from",
+      "lat": 41.5343399,
+      "lon": 2.2101384
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20392385,
+  "bounds": {
+    "minlat": 41.6171183,
+    "minlon": 2.6047261,
+    "maxlat": 41.6180168,
+    "maxlon": 2.6049794
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378266886,
+      "role": "device",
+      "lat": 41.6173140,
+      "lon": 2.6049695
+    },
+    {
+      "type": "node",
+      "ref": 417231320,
+      "role": "to",
+      "lat": 41.6171183,
+      "lon": 2.6049794
+    },
+    {
+      "type": "node",
+      "ref": 8450134456,
+      "role": "from",
+      "lat": 41.6180168,
+      "lon": 2.6047261
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20394246,
+  "bounds": {
+    "minlat": 42.5888997,
+    "minlon": -8.7650029,
+    "maxlat": 42.5900945,
+    "maxlon": -8.7646963
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13694852951,
+      "role": "device",
+      "lat": 42.5888997,
+      "lon": -8.7646963
+    },
+    {
+      "type": "node",
+      "ref": 1432732338,
+      "role": "from",
+      "lat": 42.5900945,
+      "lon": -8.7650029
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20394247,
+  "bounds": {
+    "minlat": 42.5853364,
+    "minlon": -8.7878924,
+    "maxlat": 42.5858297,
+    "maxlon": -8.7871173
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13694852952,
+      "role": "device",
+      "lat": 42.5858297,
+      "lon": -8.7871173
+    },
+    {
+      "type": "node",
+      "ref": 13694852954,
+      "role": "from",
+      "lat": 42.5853364,
+      "lon": -8.7878924
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20394380,
+  "bounds": {
+    "minlat": 41.5443770,
+    "minlon": 2.4412810,
+    "maxlat": 41.5446645,
+    "maxlon": 2.4419412
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378266849,
+      "role": "device",
+      "lat": 41.5445064,
+      "lon": 2.4413787
+    },
+    {
+      "type": "node",
+      "ref": 2827093418,
+      "role": "to",
+      "lat": 41.5443770,
+      "lon": 2.4412810
+    },
+    {
+      "type": "node",
+      "ref": 1313957925,
+      "role": "from",
+      "lat": 41.5446645,
+      "lon": 2.4419161
+    },
+    {
+      "type": "node",
+      "ref": 1313957694,
+      "role": "from",
+      "lat": 41.5446191,
+      "lon": 2.4419412
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20394385,
+  "bounds": {
+    "minlat": 41.5354093,
+    "minlon": 2.4219371,
+    "maxlat": 41.5357733,
+    "maxlon": 2.4222041
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006731,
+      "role": "device",
+      "lat": 41.5355657,
+      "lon": 2.4221102
+    },
+    {
+      "type": "node",
+      "ref": 752356650,
+      "role": "to",
+      "lat": 41.5354093,
+      "lon": 2.4222041
+    },
+    {
+      "type": "node",
+      "ref": 752356636,
+      "role": "from",
+      "lat": 41.5357733,
+      "lon": 2.4219371
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20394410,
+  "bounds": {
+    "minlat": 41.6893821,
+    "minlon": 2.4459484,
+    "maxlat": 41.6899753,
+    "maxlon": 2.4464211
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378266933,
+      "role": "device",
+      "lat": 41.6895386,
+      "lon": 2.4460355
+    },
+    {
+      "type": "node",
+      "ref": 13694963884,
+      "role": "to",
+      "lat": 41.6893821,
+      "lon": 2.4459484
+    },
+    {
+      "type": "node",
+      "ref": 1912849380,
+      "role": "to",
+      "lat": 41.6899753,
+      "lon": 2.4464211
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20394444,
+  "bounds": {
+    "minlat": 42.1807548,
+    "minlon": 2.4880815,
+    "maxlat": 42.1807978,
+    "maxlon": 2.4886024
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13447871505,
+      "role": "device",
+      "lat": 42.1807548,
+      "lon": 2.4885106
+    },
+    {
+      "type": "node",
+      "ref": 861177347,
+      "role": "to",
+      "lat": 42.1807978,
+      "lon": 2.4886024
+    },
+    {
+      "type": "node",
+      "ref": 1877852138,
+      "role": "from",
+      "lat": 42.1807593,
+      "lon": 2.4880815
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20394550,
+  "bounds": {
+    "minlat": 41.4875371,
+    "minlon": 2.1881003,
+    "maxlat": 41.4875908,
+    "maxlon": 2.1889032
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 8327585591,
+      "role": "device",
+      "lat": 41.4875378,
+      "lon": 2.1882527
+    },
+    {
+      "type": "node",
+      "ref": 12319405718,
+      "role": "to",
+      "lat": 41.4875908,
+      "lon": 2.1881003
+    },
+    {
+      "type": "node",
+      "ref": 375885531,
+      "role": "from",
+      "lat": 41.4875371,
+      "lon": 2.1889032
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20394692,
+  "bounds": {
+    "minlat": 41.4430976,
+    "minlon": 2.1865450,
+    "maxlat": 41.4439066,
+    "maxlon": 2.1868318
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 7171811497,
+      "role": "device",
+      "lat": 41.4436328,
+      "lon": 2.1868318
+    },
+    {
+      "type": "node",
+      "ref": 8379756730,
+      "role": "to",
+      "lat": 41.4439066,
+      "lon": 2.1868188
+    },
+    {
+      "type": "node",
+      "ref": 7663721759,
+      "role": "from",
+      "lat": 41.4430976,
+      "lon": 2.1865450
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20394751,
+  "bounds": {
+    "minlat": 41.4089298,
+    "minlon": 2.1108670,
+    "maxlat": 41.4089825,
+    "maxlon": 2.1112319
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992002459,
+      "role": "device",
+      "lat": 41.4089400,
+      "lon": 2.1110600
+    },
+    {
+      "type": "node",
+      "ref": 12922858326,
+      "role": "to",
+      "lat": 41.4089825,
+      "lon": 2.1112319
+    },
+    {
+      "type": "node",
+      "ref": 1127819540,
+      "role": "from",
+      "lat": 41.4089298,
+      "lon": 2.1108670
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20394799,
+  "bounds": {
+    "minlat": 41.4087805,
+    "minlon": 2.1100403,
+    "maxlat": 41.4088547,
+    "maxlon": 2.1103987
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13695199416,
+      "role": "device",
+      "lat": 41.4088320,
+      "lon": 2.1103441
+    },
+    {
+      "type": "node",
+      "ref": 8514412189,
+      "role": "to",
+      "lat": 41.4088547,
+      "lon": 2.1103987
+    },
+    {
+      "type": "node",
+      "ref": 1298758085,
+      "role": "to",
+      "lat": 41.4087805,
+      "lon": 2.1100403
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20394800,
+  "bounds": {
+    "minlat": 41.4088320,
+    "minlon": 2.1102563,
+    "maxlat": 41.4089298,
+    "maxlon": 2.1108670
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13695199416,
+      "role": "device",
+      "lat": 41.4088320,
+      "lon": 2.1103441
+    },
+    {
+      "type": "node",
+      "ref": 12922858327,
+      "role": "to",
+      "lat": 41.4088609,
+      "lon": 2.1102563
+    },
+    {
+      "type": "node",
+      "ref": 1127819540,
+      "role": "from",
+      "lat": 41.4089298,
+      "lon": 2.1108670
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20395160,
+  "bounds": {
+    "minlat": 41.5245667,
+    "minlon": 2.2288534,
+    "maxlat": 41.5247114,
+    "maxlon": 2.2290453
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13275534804,
+      "role": "device",
+      "lat": 41.5245784,
+      "lon": 2.2290453
+    },
+    {
+      "type": "node",
+      "ref": 13766398226,
+      "role": "from",
+      "lat": 41.5245667,
+      "lon": 2.2290206
+    },
+    {
+      "type": "node",
+      "ref": 13286969796,
+      "role": "to",
+      "lat": 41.5247114,
+      "lon": 2.2288534
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "maxspeed": "40",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20395161,
+  "bounds": {
+    "minlat": 41.5250417,
+    "minlon": 2.2285593,
+    "maxlat": 41.5251302,
+    "maxlon": 2.2286055
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13695451910,
+      "role": "device",
+      "lat": 41.5251302,
+      "lon": 2.2286055
+    },
+    {
+      "type": "node",
+      "ref": 13766398225,
+      "role": "from",
+      "lat": 41.5251182,
+      "lon": 2.2285593
+    },
+    {
+      "type": "node",
+      "ref": 5918197586,
+      "role": "to",
+      "lat": 41.5250417,
+      "lon": 2.2286018
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20402438,
+  "bounds": {
+    "minlat": 37.3717783,
+    "minlon": -5.9664263,
+    "maxlat": 37.3721997,
+    "maxlon": -5.9658863
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992002942,
+      "role": "device",
+      "lat": 37.3721083,
+      "lon": -5.9658863
+    },
+    {
+      "type": "node",
+      "ref": 3717354215,
+      "role": "to",
+      "lat": 37.3721997,
+      "lon": -5.9659245
+    },
+    {
+      "type": "node",
+      "ref": 13701271440,
+      "role": "from",
+      "lat": 37.3717783,
+      "lon": -5.9664263
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20410125,
+  "bounds": {
+    "minlat": 43.3822836,
+    "minlon": -2.6985008,
+    "maxlat": 43.3827314,
+    "maxlon": -2.6982800
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2278937291,
+      "role": "from",
+      "lat": 43.3822836,
+      "lon": -2.6985008
+    },
+    {
+      "type": "node",
+      "ref": 81736917,
+      "role": "device",
+      "lat": 43.3827314,
+      "lon": -2.6982800
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20416731,
+  "bounds": {
+    "minlat": 39.4669377,
+    "minlon": -6.3782138,
+    "maxlat": 39.4674231,
+    "maxlon": -6.3777679
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 3242991061,
+      "role": "device",
+      "lat": 39.4669377,
+      "lon": -6.3777679
+    },
+    {
+      "type": "node",
+      "ref": 274386400,
+      "role": "from",
+      "lat": 39.4674231,
+      "lon": -6.3782138
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20416732,
+  "bounds": {
+    "minlat": 39.4674165,
+    "minlon": -6.3787135,
+    "maxlat": 39.4680762,
+    "maxlon": -6.3781274
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2807661804,
+      "role": "from",
+      "lat": 39.4674165,
+      "lon": -6.3781274
+    },
+    {
+      "type": "node",
+      "ref": 13711480717,
+      "role": "device",
+      "lat": 39.4680762,
+      "lon": -6.3787135
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20417128,
+  "bounds": {
+    "minlat": 41.4070854,
+    "minlon": 2.1847729,
+    "maxlat": 41.4073154,
+    "maxlon": 2.1850961
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992002192,
+      "role": "device",
+      "lat": 41.4071445,
+      "lon": 2.1848758
+    },
+    {
+      "type": "node",
+      "ref": 1303457162,
+      "role": "from",
+      "lat": 41.4073154,
+      "lon": 2.1850961
+    },
+    {
+      "type": "node",
+      "ref": 11013911365,
+      "role": "to",
+      "lat": 41.4070854,
+      "lon": 2.1847729
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20417172,
+  "bounds": {
+    "minlat": 41.3987189,
+    "minlon": 2.1806702,
+    "maxlat": 41.3989609,
+    "maxlon": 2.1809951
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006447,
+      "role": "device",
+      "lat": 41.3989130,
+      "lon": 2.1808080
+    },
+    {
+      "type": "node",
+      "ref": 13711701461,
+      "role": "from",
+      "lat": 41.3987189,
+      "lon": 2.1806702
+    },
+    {
+      "type": "node",
+      "ref": 11560043448,
+      "role": "to",
+      "lat": 41.3989609,
+      "lon": 2.1809951
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20417181,
+  "bounds": {
+    "minlat": 41.3970467,
+    "minlon": 2.1634308,
+    "maxlat": 41.3972404,
+    "maxlon": 2.1636931
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006497,
+      "role": "device",
+      "lat": 41.3971200,
+      "lon": 2.1635900
+    },
+    {
+      "type": "node",
+      "ref": 12953065573,
+      "role": "from",
+      "lat": 41.3970467,
+      "lon": 2.1636931
+    },
+    {
+      "type": "node",
+      "ref": 3184416548,
+      "role": "to",
+      "lat": 41.3972404,
+      "lon": 2.1634308
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20417210,
+  "bounds": {
+    "minlat": 41.3972443,
+    "minlon": 2.1609638,
+    "maxlat": 41.3973948,
+    "maxlon": 2.1611526
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992003939,
+      "role": "device",
+      "lat": 41.3973268,
+      "lon": 2.1611088
+    },
+    {
+      "type": "node",
+      "ref": 11292248427,
+      "role": "from",
+      "lat": 41.3973948,
+      "lon": 2.1609638
+    },
+    {
+      "type": "node",
+      "ref": 10046980000,
+      "role": "to",
+      "lat": 41.3972443,
+      "lon": 2.1611526
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20417240,
+  "bounds": {
+    "minlat": 41.3967051,
+    "minlon": 2.1600496,
+    "maxlat": 41.3967678,
+    "maxlon": 2.1604298
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992003106,
+      "role": "device",
+      "lat": 41.3967678,
+      "lon": 2.1601956
+    },
+    {
+      "type": "node",
+      "ref": 1311619514,
+      "role": "from",
+      "lat": 41.3967678,
+      "lon": 2.1604298
+    },
+    {
+      "type": "node",
+      "ref": 6174898963,
+      "role": "to",
+      "lat": 41.3967051,
+      "lon": 2.1600496
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20417241,
+  "bounds": {
+    "minlat": 41.3962380,
+    "minlon": 2.1583322,
+    "maxlat": 41.3963950,
+    "maxlon": 2.1589555
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992005786,
+      "role": "device",
+      "lat": 41.3963100,
+      "lon": 2.1587900
+    },
+    {
+      "type": "node",
+      "ref": 13711736620,
+      "role": "from",
+      "lat": 41.3962380,
+      "lon": 2.1583322
+    },
+    {
+      "type": "node",
+      "ref": 11276298351,
+      "role": "to",
+      "lat": 41.3963950,
+      "lon": 2.1589555
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20417254,
+  "bounds": {
+    "minlat": 41.3939186,
+    "minlon": 2.1515449,
+    "maxlat": 41.3942731,
+    "maxlon": 2.1520210
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006578,
+      "role": "device",
+      "lat": 41.3941564,
+      "lon": 2.1517888
+    },
+    {
+      "type": "node",
+      "ref": 12953144826,
+      "role": "from",
+      "lat": 41.3939186,
+      "lon": 2.1520210
+    },
+    {
+      "type": "node",
+      "ref": 12953144825,
+      "role": "to",
+      "lat": 41.3942731,
+      "lon": 2.1515449
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20417258,
+  "bounds": {
+    "minlat": 41.3929443,
+    "minlon": 2.1523851,
+    "maxlat": 41.3931123,
+    "maxlon": 2.1526122
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992004063,
+      "role": "device",
+      "lat": 41.3930900,
+      "lon": 2.1525000
+    },
+    {
+      "type": "node",
+      "ref": 12944979539,
+      "role": "from",
+      "lat": 41.3929443,
+      "lon": 2.1523851
+    },
+    {
+      "type": "node",
+      "ref": 12944979533,
+      "role": "to",
+      "lat": 41.3931123,
+      "lon": 2.1526122
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20417259,
+  "bounds": {
+    "minlat": 41.3926454,
+    "minlon": 2.1509709,
+    "maxlat": 41.3930146,
+    "maxlon": 2.1514540
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378266784,
+      "role": "device",
+      "lat": 41.3927600,
+      "lon": 2.1513100
+    },
+    {
+      "type": "node",
+      "ref": 13711765040,
+      "role": "from",
+      "lat": 41.3930146,
+      "lon": 2.1509709
+    },
+    {
+      "type": "node",
+      "ref": 10562316423,
+      "role": "to",
+      "lat": 41.3926454,
+      "lon": 2.1514540
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20417548,
+  "bounds": {
+    "minlat": 41.3886054,
+    "minlon": 2.1284285,
+    "maxlat": 41.3889113,
+    "maxlon": 2.1296333
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992004469,
+      "role": "device",
+      "lat": 41.3887189,
+      "lon": 2.1285780
+    },
+    {
+      "type": "node",
+      "ref": 13711843381,
+      "role": "from",
+      "lat": 41.3889113,
+      "lon": 2.1296333
+    },
+    {
+      "type": "node",
+      "ref": 12884125077,
+      "role": "to",
+      "lat": 41.3886054,
+      "lon": 2.1284285
+    }
+  ],
+  "tags": {
+    "description": "Radar control paso semáforo en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419773,
+  "bounds": {
+    "minlat": 41.3834517,
+    "minlon": 2.1386370,
+    "maxlat": 41.3836104,
+    "maxlon": 2.1388098
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378266777,
+      "role": "device",
+      "lat": 41.3835800,
+      "lon": 2.1386800
+    },
+    {
+      "type": "node",
+      "ref": 12919487159,
+      "role": "from",
+      "lat": 41.3836104,
+      "lon": 2.1386370
+    },
+    {
+      "type": "node",
+      "ref": 12919487157,
+      "role": "to",
+      "lat": 41.3834517,
+      "lon": 2.1388098
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419779,
+  "bounds": {
+    "minlat": 41.3865423,
+    "minlon": 2.1410598,
+    "maxlat": 41.3869519,
+    "maxlon": 2.1415503
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992005204,
+      "role": "device",
+      "lat": 41.3868400,
+      "lon": 2.1412100
+    },
+    {
+      "type": "node",
+      "ref": 1475044289,
+      "role": "from",
+      "lat": 41.3865423,
+      "lon": 2.1415503
+    },
+    {
+      "type": "node",
+      "ref": 12952870821,
+      "role": "to",
+      "lat": 41.3869519,
+      "lon": 2.1410598
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419786,
+  "bounds": {
+    "minlat": 41.3774695,
+    "minlon": 2.1523969,
+    "maxlat": 41.3777407,
+    "maxlon": 2.1527466
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006912,
+      "role": "device",
+      "lat": 41.3776600,
+      "lon": 2.1526000
+    },
+    {
+      "type": "node",
+      "ref": 5168887388,
+      "role": "from",
+      "lat": 41.3774695,
+      "lon": 2.1523969
+    },
+    {
+      "type": "node",
+      "ref": 12887194467,
+      "role": "to",
+      "lat": 41.3777407,
+      "lon": 2.1527466
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419812,
+  "bounds": {
+    "minlat": 41.3817249,
+    "minlon": 2.1588663,
+    "maxlat": 41.3819235,
+    "maxlon": 2.1591306
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992004768,
+      "role": "device",
+      "lat": 41.3818407,
+      "lon": 2.1589844
+    },
+    {
+      "type": "node",
+      "ref": 12945306223,
+      "role": "from",
+      "lat": 41.3817249,
+      "lon": 2.1591306
+    },
+    {
+      "type": "node",
+      "ref": 11360281698,
+      "role": "to",
+      "lat": 41.3819235,
+      "lon": 2.1588663
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419883,
+  "bounds": {
+    "minlat": 41.3826137,
+    "minlon": 2.1592384,
+    "maxlat": 41.3828261,
+    "maxlon": 2.1595209
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992000793,
+      "role": "device",
+      "lat": 41.3827900,
+      "lon": 2.1594300
+    },
+    {
+      "type": "node",
+      "ref": 13713756612,
+      "role": "from",
+      "lat": 41.3826137,
+      "lon": 2.1592384
+    },
+    {
+      "type": "node",
+      "ref": 6778363778,
+      "role": "to",
+      "lat": 41.3828261,
+      "lon": 2.1595209
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419888,
+  "bounds": {
+    "minlat": 41.3853653,
+    "minlon": 2.1547215,
+    "maxlat": 41.3856012,
+    "maxlon": 2.1552491
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006225,
+      "role": "device",
+      "lat": 41.3854800,
+      "lon": 2.1549100
+    },
+    {
+      "type": "node",
+      "ref": 4470624663,
+      "role": "from",
+      "lat": 41.3856012,
+      "lon": 2.1552491
+    },
+    {
+      "type": "node",
+      "ref": 12945306228,
+      "role": "to",
+      "lat": 41.3853653,
+      "lon": 2.1547215
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419896,
+  "bounds": {
+    "minlat": 41.3883808,
+    "minlon": 2.1562198,
+    "maxlat": 41.3890517,
+    "maxlon": 2.1571061
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992000381,
+      "role": "device",
+      "lat": 41.3884800,
+      "lon": 2.1569600
+    },
+    {
+      "type": "node",
+      "ref": 30237699,
+      "role": "from",
+      "lat": 41.3890517,
+      "lon": 2.1562198
+    },
+    {
+      "type": "node",
+      "ref": 12953119989,
+      "role": "to",
+      "lat": 41.3883808,
+      "lon": 2.1571061
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419904,
+  "bounds": {
+    "minlat": 41.3875711,
+    "minlon": 2.1578030,
+    "maxlat": 41.3878523,
+    "maxlon": 2.1581739
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006794,
+      "role": "device",
+      "lat": 41.3875800,
+      "lon": 2.1581400
+    },
+    {
+      "type": "node",
+      "ref": 13713768815,
+      "role": "from",
+      "lat": 41.3878523,
+      "lon": 2.1578030
+    },
+    {
+      "type": "node",
+      "ref": 12944472290,
+      "role": "to",
+      "lat": 41.3875711,
+      "lon": 2.1581739
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419912,
+  "bounds": {
+    "minlat": 41.3884208,
+    "minlon": 2.1598960,
+    "maxlat": 41.3886507,
+    "maxlon": 2.1602010
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992002748,
+      "role": "device",
+      "lat": 41.3884500,
+      "lon": 2.1599100
+    },
+    {
+      "type": "node",
+      "ref": 4022831609,
+      "role": "from",
+      "lat": 41.3886507,
+      "lon": 2.1602010
+    },
+    {
+      "type": "node",
+      "ref": 8544947499,
+      "role": "to",
+      "lat": 41.3884208,
+      "lon": 2.1598960
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419919,
+  "bounds": {
+    "minlat": 41.3866857,
+    "minlon": 2.1657884,
+    "maxlat": 41.3869335,
+    "maxlon": 2.1661192
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992001979,
+      "role": "device",
+      "lat": 41.3868000,
+      "lon": 2.1659700
+    },
+    {
+      "type": "node",
+      "ref": 13566891964,
+      "role": "from",
+      "lat": 41.3869335,
+      "lon": 2.1657884
+    },
+    {
+      "type": "node",
+      "ref": 12688019546,
+      "role": "to",
+      "lat": 41.3866857,
+      "lon": 2.1661192
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419923,
+  "bounds": {
+    "minlat": 41.3889662,
+    "minlon": 2.1674554,
+    "maxlat": 41.3892665,
+    "maxlon": 2.1678579
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992006750,
+      "role": "device",
+      "lat": 41.3891900,
+      "lon": 2.1677300
+    },
+    {
+      "type": "node",
+      "ref": 13713776291,
+      "role": "from",
+      "lat": 41.3889662,
+      "lon": 2.1674554
+    },
+    {
+      "type": "node",
+      "ref": 12887252012,
+      "role": "to",
+      "lat": 41.3892665,
+      "lon": 2.1678579
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419945,
+  "bounds": {
+    "minlat": 41.3924219,
+    "minlon": 2.1651987,
+    "maxlat": 41.3926166,
+    "maxlon": 2.1654557
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992001656,
+      "role": "device",
+      "lat": 41.3925000,
+      "lon": 2.1653000
+    },
+    {
+      "type": "node",
+      "ref": 12944474535,
+      "role": "from",
+      "lat": 41.3926166,
+      "lon": 2.1654557
+    },
+    {
+      "type": "node",
+      "ref": 12944474538,
+      "role": "to",
+      "lat": 41.3924219,
+      "lon": 2.1651987
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419958,
+  "bounds": {
+    "minlat": 41.3913938,
+    "minlon": 2.1616060,
+    "maxlat": 41.3917165,
+    "maxlon": 2.1620414
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992004352,
+      "role": "device",
+      "lat": 41.3916200,
+      "lon": 2.1618900
+    },
+    {
+      "type": "node",
+      "ref": 13713796080,
+      "role": "from",
+      "lat": 41.3913938,
+      "lon": 2.1616060
+    },
+    {
+      "type": "node",
+      "ref": 6762205327,
+      "role": "to",
+      "lat": 41.3917165,
+      "lon": 2.1620414
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419959,
+  "bounds": {
+    "minlat": 41.3903320,
+    "minlon": 2.1602103,
+    "maxlat": 41.3905836,
+    "maxlon": 2.1605383
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992001040,
+      "role": "device",
+      "lat": 41.3904900,
+      "lon": 2.1603800
+    },
+    {
+      "type": "node",
+      "ref": 13713808024,
+      "role": "from",
+      "lat": 41.3903320,
+      "lon": 2.1602103
+    },
+    {
+      "type": "node",
+      "ref": 12945606539,
+      "role": "to",
+      "lat": 41.3905836,
+      "lon": 2.1605383
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419962,
+  "bounds": {
+    "minlat": 41.3929878,
+    "minlon": 2.1614245,
+    "maxlat": 41.3931852,
+    "maxlon": 2.1616841
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378266789,
+      "role": "device",
+      "lat": 41.3930800,
+      "lon": 2.1615500
+    },
+    {
+      "type": "node",
+      "ref": 12953042599,
+      "role": "from",
+      "lat": 41.3931852,
+      "lon": 2.1616841
+    },
+    {
+      "type": "node",
+      "ref": 12953076901,
+      "role": "to",
+      "lat": 41.3929878,
+      "lon": 2.1614245
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20419964,
+  "bounds": {
+    "minlat": 41.3901276,
+    "minlon": 2.1621521,
+    "maxlat": 41.3903795,
+    "maxlon": 2.1624854
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992003564,
+      "role": "device",
+      "lat": 41.3901800,
+      "lon": 2.1622200
+    },
+    {
+      "type": "node",
+      "ref": 12944467681,
+      "role": "from",
+      "lat": 41.3903795,
+      "lon": 2.1624854
+    },
+    {
+      "type": "node",
+      "ref": 12944467682,
+      "role": "to",
+      "lat": 41.3901276,
+      "lon": 2.1621521
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20423001,
+  "bounds": {
+    "minlat": 43.5390663,
+    "minlon": -5.6929198,
+    "maxlat": 43.5395702,
+    "maxlon": -5.6925167
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992003711,
+      "role": "device",
+      "lat": 43.5391700,
+      "lon": -5.6925900
+    },
+    {
+      "type": "node",
+      "ref": 1119709833,
+      "role": "from",
+      "lat": 43.5395702,
+      "lon": -5.6929198
+    },
+    {
+      "type": "node",
+      "ref": 3050736251,
+      "role": "to",
+      "lat": 43.5390663,
+      "lon": -5.6925167
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20423003,
+  "bounds": {
+    "minlat": 43.5276709,
+    "minlon": -5.6757478,
+    "maxlat": 43.5280381,
+    "maxlon": -5.6751354
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 5429834489,
+      "role": "device",
+      "lat": 43.5277468,
+      "lon": -5.6752293
+    },
+    {
+      "type": "node",
+      "ref": 28978940,
+      "role": "from",
+      "lat": 43.5280381,
+      "lon": -5.6757478
+    },
+    {
+      "type": "node",
+      "ref": 1119774942,
+      "role": "to",
+      "lat": 43.5276709,
+      "lon": -5.6751354
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20423086,
+  "bounds": {
+    "minlat": 43.2111493,
+    "minlon": -8.6918361,
+    "maxlat": 43.2115911,
+    "maxlon": -8.6916178
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 2378267261,
+      "role": "device",
+      "lat": 43.2114100,
+      "lon": -8.6916900
+    },
+    {
+      "type": "node",
+      "ref": 13716086240,
+      "role": "from",
+      "lat": 43.2111493,
+      "lon": -8.6918361
+    },
+    {
+      "type": "node",
+      "ref": 4623495432,
+      "role": "to",
+      "lat": 43.2115911,
+      "lon": -8.6916178
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20426141,
+  "bounds": {
+    "minlat": 43.2575005,
+    "minlon": -2.9356621,
+    "maxlat": 43.2577554,
+    "maxlon": -2.9355571
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 992003595,
+      "role": "device",
+      "lat": 43.2576185,
+      "lon": -2.9356580
+    },
+    {
+      "type": "node",
+      "ref": 13718176167,
+      "role": "from",
+      "lat": 43.2577554,
+      "lon": -2.9355571
+    },
+    {
+      "type": "node",
+      "ref": 12990087524,
+      "role": "to",
+      "lat": 43.2575005,
+      "lon": -2.9356621
+    }
+  ],
+  "tags": {
+    "description": "Radar control semáforo paso en rojo.",
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 20443926,
+  "bounds": {
+    "minlat": 40.5817531,
+    "minlon": -4.0005259,
+    "maxlat": 40.5819090,
+    "maxlon": -4.0002145
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 5326355963,
+      "role": "device",
+      "lat": 40.5819090,
+      "lon": -4.0002145
+    },
+    {
+      "type": "node",
+      "ref": 12587354808,
+      "role": "from",
+      "lat": 40.5817531,
+      "lon": -4.0005259
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 21223979,
+  "bounds": {
+    "minlat": 43.5420218,
+    "minlon": -6.5336578,
+    "maxlat": 43.5421326,
+    "maxlon": -6.5335903
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 11281587373,
+      "role": "device",
+      "lat": 43.5420218,
+      "lon": -6.5336578
+    },
+    {
+      "type": "node",
+      "ref": 180555382,
+      "role": "from",
+      "lat": 43.5421326,
+      "lon": -6.5335903
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 21227765,
+  "bounds": {
+    "minlat": 43.3655511,
+    "minlon": -5.8409179,
+    "maxlat": 43.3657762,
+    "maxlon": -5.8402555
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10700532386,
+      "role": "from",
+      "lat": 43.3655511,
+      "lon": -5.8402555
+    },
+    {
+      "type": "node",
+      "ref": 10700551497,
+      "role": "device",
+      "lat": 43.3657762,
+      "lon": -5.8409179
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 21275848,
+  "bounds": {
+    "minlat": 43.3546283,
+    "minlon": -5.8435677,
+    "maxlat": 43.3546497,
+    "maxlon": -5.8424060
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 3160137220,
+      "role": "from",
+      "lat": 43.3546283,
+      "lon": -5.8424060
+    },
+    {
+      "type": "node",
+      "ref": 3160137221,
+      "role": "device",
+      "lat": 43.3546497,
+      "lon": -5.8435677
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 21275849,
+  "bounds": {
+    "minlat": 43.3631670,
+    "minlon": -5.8583724,
+    "maxlat": 43.3632828,
+    "maxlon": -5.8580726
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 31289454,
+      "role": "device",
+      "lat": 43.3631670,
+      "lon": -5.8583724
+    },
+    {
+      "type": "node",
+      "ref": 493428666,
+      "role": "from",
+      "lat": 43.3632828,
+      "lon": -5.8580726
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 21440725,
+  "bounds": {
+    "minlat": 40.0502758,
+    "minlon": -2.1227035,
+    "maxlat": 40.0507789,
+    "maxlon": -2.1222608
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 14214804673,
+      "role": "device",
+      "lat": 40.0507789,
+      "lon": -2.1227035
+    },
+    {
+      "type": "node",
+      "ref": 1173075114,
+      "role": "from",
+      "lat": 40.0502758,
+      "lon": -2.1222608
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 21498742,
+  "bounds": {
+    "minlat": 37.3368285,
+    "minlon": -3.8323685,
+    "maxlat": 37.3369636,
+    "maxlon": -3.8323637
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 10311264459,
+      "role": "device",
+      "lat": 37.3369636,
+      "lon": -3.8323685
+    },
+    {
+      "type": "node",
+      "ref": 14251774092,
+      "role": "from",
+      "lat": 37.3368285,
+      "lon": -3.8323637
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 23056730,
+  "bounds": {
+    "minlat": 40.4384826,
+    "minlon": -3.7008354,
+    "maxlat": 40.4385413,
+    "maxlon": -3.7005391
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 13619863988,
+      "role": "device",
+      "lat": 40.4384826,
+      "lon": -3.7005391
+    },
+    {
+      "type": "node",
+      "ref": 14370108365,
+      "role": "from",
+      "lat": 40.4385413,
+      "lon": -3.7008354
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 23056965,
+  "bounds": {
+    "minlat": 36.7361286,
+    "minlon": -4.4335921,
+    "maxlat": 36.7362873,
+    "maxlon": -4.4331102
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 418956965,
+      "role": "from",
+      "lat": 36.7361286,
+      "lon": -4.4335921
+    },
+    {
+      "type": "node",
+      "ref": 4827922364,
+      "role": "to",
+      "lat": 36.7362873,
+      "lon": -4.4331102
+    },
+    {
+      "type": "node",
+      "ref": 14130760508,
+      "role": "device",
+      "lat": 36.7362016,
+      "lon": -4.4331765
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 23056970,
+  "bounds": {
+    "minlat": 36.7374610,
+    "minlon": -4.4274084,
+    "maxlat": 36.7374978,
+    "maxlon": -4.4269791
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 14130760510,
+      "role": "device",
+      "lat": 36.7374610,
+      "lon": -4.4271987
+    },
+    {
+      "type": "node",
+      "ref": 14130760512,
+      "role": "to",
+      "lat": 36.7374978,
+      "lon": -4.4269791
+    },
+    {
+      "type": "node",
+      "ref": 303194766,
+      "role": "from",
+      "lat": 36.7374804,
+      "lon": -4.4274084
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 23108457,
+  "bounds": {
+    "minlat": 36.7237362,
+    "minlon": -4.4551996,
+    "maxlat": 36.7239556,
+    "maxlon": -4.4548681
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 14489500468,
+      "role": "device",
+      "lat": 36.7237362,
+      "lon": -4.4549019
+    },
+    {
+      "type": "node",
+      "ref": 905003267,
+      "role": "from",
+      "lat": 36.7239556,
+      "lon": -4.4551996
+    },
+    {
+      "type": "node",
+      "ref": 3653985697,
+      "role": "to",
+      "lat": 36.7237877,
+      "lon": -4.4548681
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 23108494,
+  "bounds": {
+    "minlat": 36.7149628,
+    "minlon": -4.4485555,
+    "maxlat": 36.7153957,
+    "maxlon": -4.4480158
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 14489495040,
+      "role": "device",
+      "lat": 36.7153957,
+      "lon": -4.4480158
+    },
+    {
+      "type": "node",
+      "ref": 2897394534,
+      "role": "to",
+      "lat": 36.7150626,
+      "lon": -4.4480185
+    },
+    {
+      "type": "node",
+      "ref": 250318326,
+      "role": "from",
+      "lat": 36.7149628,
+      "lon": -4.4485555
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+},
+{
+  "type": "relation",
+  "id": 23108506,
+  "bounds": {
+    "minlat": 36.7129680,
+    "minlon": -4.4315196,
+    "maxlat": 36.7130430,
+    "maxlon": -4.4312279
+  },
+  "members": [
+    {
+      "type": "node",
+      "ref": 14489498227,
+      "role": "device",
+      "lat": 36.7130430,
+      "lon": -4.4315196
+    },
+    {
+      "type": "node",
+      "ref": 3652503194,
+      "role": "to",
+      "lat": 36.7129680,
+      "lon": -4.4314445
+    },
+    {
+      "type": "node",
+      "ref": 420064829,
+      "role": "from",
+      "lat": 36.7130362,
+      "lon": -4.4312279
+    }
+  ],
+  "tags": {
+    "enforcement": "traffic_signals",
+    "type": "enforcement"
+  }
+}
+
+  ]
+}

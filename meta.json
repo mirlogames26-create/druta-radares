@@ -1,9 +1,9 @@
 {
- "fecha": "2026-12-19",
- "radares": 3702,
+ "fecha": "2026-12-22",
+ "radares": 3709,
  "por_tipo": {
   "tramo_fin": 235,
-  "fijo": 2998,
+  "fijo": 3005,
   "tramo_inicio": 240,
   "semaforo": 229
  },
