@@ -12,8 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Bajar DGT y OpenStreetMap
@@ -24,12 +24,14 @@ jobs:
         run: python scripts/unir_radares.py
       - name: Publicar si ha cambiado
         run: |
+          git config user.name "druta-radares"
+          git config user.email "druta-radares@users.noreply.github.com"
           if git diff --quiet -- radares.json; then
             echo "Sin cambios en los radares"
+            git add cache
+            git diff --cached --quiet || { git commit -m "Copia de OSM $(date -u +%F)"; git push; }
           else
-            git config user.name "druta-radares"
-            git config user.email "druta-radares@users.noreply.github.com"
-            git add radares.json meta.json
+            git add radares.json meta.json cache
             git commit -m "Radares $(date -u +%F): $(python -c 'import json;print(json.load(open("meta.json"))["radares"])')"
             git push
           fi
